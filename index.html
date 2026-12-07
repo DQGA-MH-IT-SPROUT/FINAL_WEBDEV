@@ -11,10 +11,17 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
     <script src="JS/products.js" defer></script>
+    <script src="JS/project-data.js" defer></script>
     <script src="JS/images.js" defer></script>
     <script src="JS/app.js" defer></script>
   </head>
   <body>
+    <div class="launch-screen" aria-hidden="true">
+      <div class="launch-brand">
+        <img src="images/Logo.png" alt="">
+        <span>NotStolen</span>
+      </div>
+    </div>
     <div class="service-bar">
       <div class="service-bar-inner">
         <span data-i18n="serviceBar">Đồ cũ · Từng món có mô tả riêng · Người đăng minh bạch</span>
@@ -25,27 +32,27 @@
     <header class="site-header">
       <div class="header-main">
         <a class="brand" href="#" aria-label="NotStolen — Trang chủ" data-i18n-aria-label="homeLabel">
-          <span class="brand-mark" aria-hidden="true">NS</span>
+          <img class="brand-mark" src="images/Logo.png" alt="">
           <span class="brand-name">NotStolen<span class="brand-period">.</span></span>
         </a>
         <label class="search-box" for="searchInput">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+          <span class="ui-icon ui-icon-search" aria-hidden="true"></span>
           <input id="searchInput" type="search" autocomplete="off" data-i18n-placeholder="searchPlaceholder" placeholder="Tìm điện thoại, laptop, tai nghe...">
           <kbd data-i18n="searchShortcut">Ctrl K</kbd>
         </label>
         <div class="header-actions">
-          <button class="header-link" id="accountButton" type="button" aria-label="Tài khoản"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.4 3-5.2 7-5.2s6.5 1.8 7 5.2"/></svg><span data-i18n="signIn">Đăng nhập</span></button>
-          <button class="header-link" id="manageButton" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h8M8 17h4"/></svg><span data-i18n="myListings">Quản lý</span></button>
+          <button class="header-link" id="accountButton" type="button" aria-label="Tài khoản"><span class="ui-icon ui-icon-user" aria-hidden="true"></span><span data-i18n="signIn">Đăng nhập</span></button>
+          <button class="header-link" id="manageButton" type="button" hidden><span class="ui-icon ui-icon-manage" aria-hidden="true">☷</span><span data-i18n="myListings">Quản lý</span></button>
           <button class="header-link favorites-filter" id="favoritesFilter" type="button" aria-pressed="false">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.7c0 4.5-8.8 10-8.8 10s-8.8-5.5-8.8-10a4.5 4.5 0 0 1 8.8-1.6 4.5 4.5 0 0 1 8.8 1.6Z"/></svg>
+            <span class="ui-icon ui-icon-text" aria-hidden="true">♡</span>
             <span data-i18n="favorites">Yêu thích</span>
           </button>
           <button class="icon-button language-toggle" id="languageToggle" type="button" aria-label="Switch to English" data-i18n-aria-label="languageLabel">EN</button>
           <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Bật giao diện tối" data-i18n-aria-label="themeDark">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg>
+            <span class="ui-icon ui-icon-text" aria-hidden="true">☾</span>
           </button>
           <button class="cart-button" id="openCart" type="button" aria-label="Mở giỏ hàng" data-i18n-aria-label="cart">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+            <span class="ui-icon ui-icon-text" aria-hidden="true">🛒</span>
             <span data-i18n="cart">Giỏ hàng</span>
             <span class="cart-count" id="cartCount" aria-live="polite">0</span>
           </button>
@@ -55,11 +62,13 @@
         <div class="category-nav-inner">
           <span class="browse-label" data-i18n="browseCategories">Danh mục</span>
           <div class="category-list" id="categoryList"></div>
+          <button class="category-scroll" id="categoryScrollNext" type="button" hidden aria-label="Cuộn tiếp danh mục" data-i18n-aria-label="categoryScrollNext">›</button>
         </div>
       </nav>
     </header>
 
-    <main>
+    <main tabindex="-1">
+      <div id="homePage">
       <section class="shop-intro">
         <div class="shop-intro-copy">
           <span class="intro-kicker"><span class="live-dot"></span><span data-i18n="heroEyebrow">MUA ĐỒ ĐÃ KIỂM ĐỊNH · DÙNG TỐT MỖI NGÀY</span></span>
@@ -67,7 +76,7 @@
           <p data-i18n="shopBannerText">Mỗi món đều được kiểm tra và mô tả đúng tình trạng trước khi lên kệ.</p>
         </div>
         <div class="intro-proof">
-          <div class="proof-stamp">NS<span>✓</span></div>
+          <div class="proof-stamp"><img src="images/Logo.png" alt=""><span>✓</span></div>
           <div><strong data-i18n="introProofTitle">Mỗi tin đăng là một món đồ riêng</strong><small data-i18n="introProofText">Ảnh thật · ghi rõ khuyết điểm · đánh giá người đăng</small></div>
           <span class="proof-arrow" aria-hidden="true">↗</span>
         </div>
@@ -95,12 +104,14 @@
               </select>
             </div>
             <div class="filter-group">
-              <label for="conditionFilter" data-i18n="condition">Tình trạng</label>
+              <label for="conditionFilter" data-i18n="conditionField">Xếp hạng tình trạng / chất lượng</label>
               <select id="conditionFilter">
                 <option value="all" data-i18n="allConditions">Tất cả tình trạng</option>
-                <option value="A" data-i18n="conditionA">A — Như mới</option>
-                <option value="B" data-i18n="conditionB">B — Rất tốt</option>
-                <option value="C" data-i18n="conditionC">C — Tốt</option>
+                <option value="likeNew" data-i18n="gradeLikeNew">Như mới</option>
+                <option value="veryGood" data-i18n="gradeVeryGood">Rất tốt</option>
+                <option value="good" data-i18n="gradeGood">Tốt</option>
+                <option value="fair" data-i18n="gradeFair">Tạm</option>
+                <option value="poor" data-i18n="gradePoor">Tệ</option>
               </select>
             </div>
             <div class="filter-note"><span>✓</span><p data-i18n="filterTip">Mỗi món đồ đều có mô tả tình trạng thật.</p></div>
@@ -133,18 +144,34 @@
         <div class="promise-heading"><span class="promise-check">✓</span><div><strong data-i18n="promiseShortTitle">Mua đồ cũ với đủ thông tin để tự tin chọn.</strong><p data-i18n="promiseShortText">Xem ảnh người đăng cung cấp, khuyết điểm cụ thể và đánh giá người đăng.</p></div></div>
         <div class="promise-points"><span><b>01</b><span data-i18n="promisePoint1">Một tin cho từng món đồ thật</span></span><span><b>02</b><span data-i18n="promisePoint2">Khuyết điểm được nêu rõ</span></span><span><b>03</b><span data-i18n="promisePoint3">Báo cáo tin đáng ngờ</span></span></div>
       </section>
+      </div>
+
+      <section class="listing-page" id="detailDialog" hidden aria-label="Chi tiết tin đăng">
+        <div class="page-toolbar">
+          <button class="text-button" type="button" data-back-catalog>← <span data-i18n="detailBack">Quay lại danh sách</span></button>
+        </div>
+        <div id="detailContent"></div>
+      </section>
+
+      <section class="order-page" id="checkoutDialog" hidden aria-label="Chi tiết đặt hàng">
+        <div class="page-toolbar">
+          <button class="text-button" type="button" data-back-catalog>← <span data-i18n="detailBack">Quay lại danh sách</span></button>
+        </div>
+        <div id="checkoutContent"></div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <a class="brand footer-brand" href="#"><span class="brand-mark">NS</span><span class="brand-name">NotStolen<span class="brand-period">.</span></span></a>
+      <a class="brand footer-brand" href="#"><img class="brand-mark" src="images/Logo.png" alt=""><span class="brand-name">NotStolen<span class="brand-period">.</span></span></a>
       <p data-i18n="footerLine">Đồ tốt được dùng lâu hơn. Cảm ơn bạn đã chọn mua có ý thức.</p>
+      <div class="footer-contacts">
+        <p><strong data-i18n="webDeveloper">Người làm web</strong>: Dương Quang Gia Ân</p>
+        <p><strong data-i18n="adminContact">Liên hệ quản trị viên</strong>: Trương Quang Thái, Trì Gia Hoàng</p>
+        <p><strong data-i18n="customerSupport">Chăm sóc khách hàng</strong>: Lê Minh Toàn, Nguyễn Vĩnh Kỳ</p>
+        <p><a href="https://dqga-mh-it-sprout.github.io/MIDTERM-WEB/" target="_blank" rel="noopener noreferrer">Link nhóm</a></p>
+      </div>
       <span>© 2026 NotStolen <span data-i18n="demoLabel">· Bản trình diễn học tập</span></span>
     </footer>
-
-    <dialog class="detail-dialog" id="detailDialog" aria-labelledby="detailTitle">
-      <button class="dialog-close" type="button" data-close-dialog aria-label="Đóng" data-i18n-aria-label="close">×</button>
-      <div id="detailContent"></div>
-    </dialog>
 
     <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
       <div class="cart-dialog-header"><div><span class="section-kicker" data-i18n="yourBag">GIỎ HÀNG CỦA BẠN</span><h2 id="cartTitle" data-i18n="cart">Giỏ hàng</h2></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng" data-i18n-aria-label="close">×</button></div>
@@ -154,16 +181,14 @@
       <p class="demo-disclaimer" data-i18n="demoDisclaimer">Bản trình diễn: không thu thập thông tin thanh toán, không tạo đơn hàng thật.</p>
     </dialog>
 
-    <dialog class="checkout-dialog" id="checkoutDialog" aria-labelledby="checkoutTitle">
-      <button class="dialog-close" type="button" data-close-dialog aria-label="Đóng" data-i18n-aria-label="close">×</button>
-      <div id="checkoutContent"></div>
-    </dialog>
-
     <dialog class="workflow-dialog" id="workflowDialog" aria-labelledby="workflowTitle">
       <div class="workflow-header"><div><span class="section-kicker" id="workflowKicker"></span><h2 id="workflowTitle"></h2></div><button class="dialog-close" type="button" data-close-dialog aria-label="Đóng" data-i18n-aria-label="close">×</button></div>
       <div class="workflow-content" id="workflowContent"></div>
     </dialog>
 
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang" data-i18n-aria-label="backToTop" hidden>
+      <span aria-hidden="true">↑</span><span data-i18n="backToTop">Lên đầu trang</span>
+    </button>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>

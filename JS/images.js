@@ -59,8 +59,24 @@
     return { supported: true, saved: true, message: "Project image folder connected." };
   }
 
+  async function selectProjectDataFolder() {
+    if (typeof window.showDirectoryPicker !== "function") {
+      return { supported: false, saved: false, message: "Folder access is not supported in this browser." };
+    }
+    const handle = await window.showDirectoryPicker({ mode: "readwrite" });
+    if (!(await requestWritePermission(handle))) throw new Error("Folder write permission was not granted.");
+    await storeRecord("settings", { key: "project-data-folder", handle });
+    await storeRecord("settings", { key: "project-folder", handle });
+    return { supported: true, saved: true, message: "Project data folder connected." };
+  }
+
   async function hasProjectFolder() {
     const record = await readRecord("settings", "project-folder");
+    return Boolean(record && record.handle);
+  }
+
+  async function hasProjectDataFolder() {
+    const record = await readRecord("settings", "project-data-folder");
     return Boolean(record && record.handle);
   }
 
@@ -72,6 +88,23 @@
 
   async function directory(parent, name) {
     return parent.getDirectoryHandle(name, { create: true });
+  }
+
+  async function writeProjectFile(path, contents) {
+    const record = await readRecord("settings", "project-data-folder");
+    if (!record || !record.handle) return { saved: false };
+    if (!(await requestWritePermission(record.handle))) throw new Error("Project folder write permission was not granted.");
+    const parts = path.replace(/\\/g, "/").split("/");
+    if (!parts.length || parts.some((part) => !part || part === "." || part === "..")) {
+      throw new Error("Invalid project file path.");
+    }
+    let parent = record.handle;
+    for (const part of parts.slice(0, -1)) parent = await directory(parent, part);
+    const file = await parent.getFileHandle(parts[parts.length - 1], { create: true });
+    const writable = await file.createWritable();
+    await writable.write(contents);
+    await writable.close();
+    return { saved: true };
   }
 
   async function saveImage(file, listingSlug, index) {
@@ -104,13 +137,18 @@
     return { id, name: file.name, path: record.path, storage: record.storage, warning };
   }
 
-  async function getImageUrl(id) {
+  async function getImageUrl(id, projectPath, storage) {
+    if (storage === "project" && projectPath) {
+      return new URL(projectPath.replace(/\\/g, "/"), window.location.href).href;
+    }
     if (imageUrls.has(id)) return imageUrls.get(id);
     const record = await readRecord("images", id);
-    if (!record || !record.blob) return "";
-    const url = URL.createObjectURL(record.blob);
-    imageUrls.set(id, url);
-    return url;
+    if (record && record.blob) {
+      const url = URL.createObjectURL(record.blob);
+      imageUrls.set(id, url);
+      return url;
+    }
+    return projectPath ? new URL(projectPath.replace(/\\/g, "/"), window.location.href).href : "";
   }
 
   async function removeImage(id) {
@@ -123,5 +161,8 @@
     });
   }
 
-  window.NotStolenImages = { selectProjectFolder, hasProjectFolder, saveImage, getImageUrl, removeImage };
+  window.NotStolenImages = {
+    selectProjectFolder, selectProjectDataFolder, hasProjectFolder, hasProjectDataFolder,
+    writeProjectFile, saveImage, getImageUrl, removeImage
+  };
 })();

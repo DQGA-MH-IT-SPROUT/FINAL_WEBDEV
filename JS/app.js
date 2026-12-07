@@ -11,15 +11,37 @@
       publisher: "Người đăng", admin: "Quản trị viên", chooseRole: "Chọn vai trò",
       demoSecurity: "Bản demo: tài khoản và dữ liệu chỉ lưu trong trình duyệt này; không dùng mật khẩu thật.",
       myListings: "Quản lý", manageSite: "Bảng quản trị", createListing: "Đăng món đồ",
+      coupons: "Mã giảm giá", createCoupon: "Tạo mã giảm giá", noCoupons: "Chưa có coupon nào.",
+      couponCode: "Mã coupon",
+      couponPercent: "Mức giảm (%)", couponLimitType: "Giới hạn sử dụng",
+      couponUnlimited: "Không giới hạn", couponLimited: "Giới hạn lượt dùng",
+      couponMaxUses: "Số lượt dùng tối đa", couponScopeHint: "Mã do người bán tạo chỉ áp dụng cho tin đăng của chính người đó.",
+      couponAllListings: "Áp dụng cho tất cả tin đăng", couponOwnListings: "Chỉ tin đăng của người bán này",
+      couponActive: "Đang hoạt động", couponInactive: "Đã tắt", couponUsed: "Đã dùng",
+      couponEnable: "Bật mã", couponDisable: "Tắt mã", couponCreated: "Đã tạo coupon.",
+      couponCodeTaken: "Mã đã được sử dụng hoặc dành riêng.",
+      couponCodeFormat: "Dùng 3–24 ký tự: chữ, số, dấu gạch ngang hoặc gạch dưới.",
+      couponPercentInvalid: "Phần trăm giảm phải từ 1 đến 100.",
+      couponLimitInvalid: "Số lượt dùng tối đa phải là số nguyên dương.",
+      couponNotApplicable: "Mã này không áp dụng cho tin nào trong đơn hàng.",
       editListing: "Sửa tin đăng", saveListing: "Lưu tin đăng", cancel: "Hủy",
       listingName: "Tên sản phẩm", description: "Mô tả sản phẩm", categoryField: "Danh mục",
       priceField: "Giá bán (VND)", comparePriceField: "Giá tham khảo (VND)",
-      conditionField: "Xếp hạng tình trạng", conditionDetails: "Mô tả tình trạng",
+      conditionField: "Xếp hạng tình trạng / chất lượng", conditionDetails: "Mô tả tình trạng",
       damageLocation: "Vị trí và chi tiết hư hỏng/xước", warrantyField: "Bảo hành",
       photoFiles: "Ảnh thật của món đồ", choosePhotos: "Chọn ảnh",
       connectImageFolder: "Chọn thư mục dự án để lưu ảnh", imageFolderReady: "Đã kết nối thư mục ảnh dự án",
       imageFolderFallback: "Ảnh lưu trong bộ nhớ của trình duyệt, không nằm trong thư mục dự án.",
       folderSavingHint: "Chọn thư mục gốc FINAL; ảnh sẽ lưu tại product/<mã-tin>/itsresources/.",
+      connectProjectData: "Kết nối thư mục dự án để tự lưu dữ liệu",
+      portableProjectData: "Dữ liệu mang theo dự án",
+      projectDataConnected: "Đã kết nối thư mục dự án; thay đổi sẽ tự đồng bộ",
+      exportProjectData: "Tải dữ liệu mang theo dự án",
+      projectDataHelp: "Kết nối thư mục gốc FINAL để tự lưu. Nếu tải tệp, thay JS/project-data.js bằng tệp tải xuống rồi gửi toàn bộ thư mục. Ảnh chỉ chuyển được nếu đã lưu trong thư mục dự án. Tệp có thông tin tài khoản; chỉ chia sẻ với người bạn tin tưởng.",
+      projectDataSaved: "Đã lưu dữ liệu vào JS/project-data.js.",
+      projectDataSaveFailed: "Không đồng bộ được dữ liệu vào thư mục dự án. Hãy kết nối lại hoặc tải tệp dữ liệu.",
+      projectDataPhotoWarning: "Dữ liệu đã lưu; ảnh chỉ có trong trình duyệt này sẽ không đi theo dự án.",
+      photoLoadError: "Không tải được ảnh tin đăng; đang hiển thị hình minh họa thay thế.",
       publisherLabel: "Người đăng", publisherReputation: "Uy tín người đăng",
       publisherReviews: "đánh giá người đăng", reviewPublisher: "Đánh giá người đăng",
       comments: "Bình luận", commentPlaceholder: "Chia sẻ nhận xét của bạn...", postComment: "Gửi bình luận",
@@ -33,6 +55,7 @@
       listings: "Tin đăng", categories: "Danh mục", settings: "Cài đặt",
       addCategory: "Thêm danh mục", categoryNameVi: "Tên danh mục (Tiếng Việt)",
       categoryNameEn: "Tên danh mục (Tiếng Anh)", categoryKeywords: "Từ khóa tìm kiếm",
+      fixedCategory: "Danh mục mặc định",
       archive: "Ẩn / lưu trữ", restore: "Khôi phục", makePublisher: "Cấp quyền người đăng",
       makeCustomer: "Chuyển thành khách hàng", currentPassword: "Mật khẩu hiện tại",
       removeListing: "Gỡ tin đăng", removeAccount: "Vô hiệu hóa tài khoản",
@@ -57,11 +80,32 @@
       enter: "Nhập nội dung", noComments: "Chưa có bình luận.", samplePublisherReview: "Người đăng này chưa có đánh giá mới.",
       unverifiedReview: "Đánh giá demo, chưa xác minh giao dịch",
       damageNotListed: "Người đăng chưa bổ sung chi tiết hư hỏng.", usernameTaken: "Tên đăng nhập đã được sử dụng.",
-      photoLimit: "Mỗi tin được chọn tối đa 6 ảnh, mỗi ảnh không quá 8 MB.",
-      photoRequired: "Vui lòng chọn ít nhất một ảnh thật của món đồ.",
+      photoLimit: "Mỗi tin được chọn tối đa 10 ảnh, mỗi ảnh không quá 8 MB.",
       deletePermanently: "Xóa vĩnh viễn", reviewTitle: "Đánh giá người đăng",
       operationFailed: "Không thể hoàn tất thao tác.", itemAlreadyInCart: "Món đồ duy nhất này đã có trong giỏ.",
+      gradeLikeNew: "Như mới", gradeVeryGood: "Rất tốt", gradeGood: "Tốt", gradeFair: "Tạm", gradePoor: "Tệ",
+      buyNow: "Mua ngay", addPhotos: "Thêm / thay ảnh sản phẩm", maxPhotos: "Tối đa 10 ảnh, mỗi ảnh không quá 8 MB.",
+      detailBack: "Quay lại danh sách", contactPublisher: "Liên hệ người đăng",
+      inquiryName: "Tên của bạn", inquiryMessage: "Tin nhắn", sendInquiry: "Gửi tin nhắn",
+      inquirySent: "Đã lưu tin nhắn trong trình duyệt này.", inquiryInbox: "Tin nhắn hỏi mua",
+      publisherVerify: "Đăng ký xác minh người bán", publisherVerifyPending: "Đang chờ quản trị viên xác minh",
+      publisherVerified: "Tài khoản người bán đã xác minh", approvePublisher: "Xác minh người bán",
+      orders: "Đơn hàng đã lưu", noOrders: "Chưa có đơn hàng nào.",
+      orderBuyer: "Người mua", orderRecipient: "Người nhận", orderPhone: "Số điện thoại",
+      deliveryAddress: "Địa chỉ nhận hàng", voucher: "Mã voucher / coupon",
+      voucherHint: "Dùng NS10 hoặc mã do quản trị viên/người bán cung cấp. Mã người bán chỉ áp dụng cho tin của họ.", originalPrice: "Giá niêm yết",
+      couponDiscount: "Giảm giá voucher", tax: "Thuế ước tính (8%)",
+      shippingFee: "Phí vận chuyển", insurance: "Bảo hiểm hàng hóa (1%)",
+      orderTotal: "Tổng đơn", placeOrder: "Lưu và xác nhận đơn hàng demo",
+      orderSaved: "Đơn hàng đã được lưu trên trình duyệt này.",
+      orderSaveFailed: "Không lưu được đơn hàng vào bộ nhớ trình duyệt.",
+      orderDemoNote: "Đây là ước tính minh họa; không có thanh toán hoặc giao hàng thật.",
+      invalidCoupon: "Mã không hợp lệ, đã tắt hoặc đã hết lượt sử dụng.",
+      itemTotal: "Tổng cho món này", orderNumber: "Mã đơn", orderDate: "Ngày đặt",
+      guestBuyer: "Khách", publisherContactNote: "Tin nhắn chỉ lưu trong trình duyệt này, không được gửi qua máy chủ.",
       browseCategories: "Danh mục",
+  categoryScrollNext: "Cuộn tiếp danh mục",
+  categoryScrollPrevious: "Cuộn về danh mục trước",
       shopBanner: "Đồ tốt, giá thật.<br><span>Dùng thêm một vòng đời.</span>",
       shopBannerText: "Xem từng món đồ riêng biệt, đọc kỹ mô tả và đánh giá người đăng trước khi chọn.",
       introProofTitle: "Mỗi tin đăng là một món đồ riêng",
@@ -79,8 +123,8 @@
       favorites: "Sản phẩm yêu thích", filters: "Bộ lọc", reset: "Xóa lọc",
       maxPrice: "Mức giá tối đa", anyPrice: "Tất cả mức giá", under5m: "Dưới 5 triệu",
       under10m: "Dưới 10 triệu", under20m: "Dưới 20 triệu", searchShortcut: "Ctrl K",
-      condition: "Tình trạng", allConditions: "Tất cả tình trạng", conditionA: "A — Như mới",
-      conditionB: "B — Rất tốt", conditionC: "C — Tốt", filterTip: "Đọc mô tả và xem ảnh người đăng cung cấp trước khi chọn.",
+      condition: "Tình trạng / chất lượng", allConditions: "Tất cả tình trạng",
+      filterTip: "Đọc mô tả và xem ảnh người đăng cung cấp trước khi chọn.",
       sortBy: "Sắp xếp:", sortFeatured: "Nổi bật", sortPriceLow: "Giá thấp đến cao",
       sortPriceHigh: "Giá cao đến thấp", sortName: "Tên A–Z",
       emptyTitle: "Chưa tìm thấy sản phẩm phù hợp", emptyText: "Thử đổi từ khóa hoặc nới lỏng bộ lọc nhé.",
@@ -91,20 +135,18 @@
       promisePoint3: "Báo cáo tin đáng ngờ",
       footerLine: "Đồ tốt được dùng lâu hơn. Cảm ơn bạn đã chọn mua có ý thức.",
       demoLabel: "· Bản trình diễn học tập", add: "Thêm vào giỏ", added: "Đã thêm vào giỏ hàng",
-      popular: "ĐƯỢC YÊU THÍCH", goodDeal: "GIÁ TỐT", condShortA: "NHƯ MỚI",
-      condShortB: "RẤT TỐT", condShortC: "TỐT", categoryAll: "Tất cả",
+      popular: "ĐƯỢC YÊU THÍCH", goodDeal: "GIÁ TỐT", categoryAll: "Tất cả",
       categoryPhones: "Điện thoại", categoryLaptops: "Laptop", categoryTablets: "Máy tính bảng",
       categoryAudio: "Âm thanh", categoryCameras: "Máy ảnh", categoryAccessories: "Phụ kiện",
       itemCount: "sản phẩm", sellerInspected: "✓ Đã kiểm định", yourBag: "GIỎ HÀNG CỦA BẠN",
       cartEmpty: "Giỏ hàng đang trống. Chọn món đồ bạn thích nhé!", subtotal: "Tạm tính",
       shipping: "Phí giao hàng", free: "Miễn phí", total: "Tổng cộng",
       checkout: "Tiếp tục đặt hàng", demoDisclaimer: "Bản trình diễn: không thu thập thông tin thanh toán, không tạo đơn hàng thật.",
-      remove: "Xóa sản phẩm", decrease: "Giảm số lượng", increase: "Tăng số lượng",
+      remove: "Xóa sản phẩm",
       detailCondition: "Tình trạng thực tế", detailSeller: "Người bán", detailWarranty: "Bảo hành",
       referencePrice: "Giá tham khảo sản phẩm tương tự", similarProducts: "Sản phẩm tương tự",
-      customerReviews: "Đánh giá mẫu", reviewWord: "đánh giá", sampleReview: "Sản phẩm đúng mô tả, kiểm tra kỹ và sử dụng rất ổn.",
       checkoutTitle: "Xác nhận đơn hàng demo", checkoutIntro: "Kiểm tra lại giỏ hàng trước khi xác nhận đơn hàng thử nghiệm.",
-      confirmDemo: "Xác nhận đơn hàng demo", demoOrderTitle: "Đặt hàng demo thành công!",
+      demoOrderTitle: "Đặt hàng demo thành công!",
       demoOrderText: "Đây chỉ là trạng thái minh họa cho bài tập. Không có đơn hàng hoặc thanh toán thật nào được tạo.",
       continueShopping: "Tiếp tục mua sắm", cartCountLabel: "sản phẩm trong giỏ",
       themeLight: "Bật giao diện sáng", themeDark: "Bật giao diện tối",
@@ -112,9 +154,13 @@
       itemRemoved: "Đã xóa sản phẩm khỏi giỏ", favoriteAdded: "Đã thêm vào yêu thích",
       favoriteRemoved: "Đã bỏ khỏi yêu thích", favoritesOnly: "Đang xem sản phẩm yêu thích",
       categoryLabel: "Danh mục", noSimilar: "Giá tham khảo dựa trên sản phẩm mới cùng phân khúc.",
-      stock: "Còn", stockUnit: "sản phẩm", saved: "Tiết kiệm", compared: "so với giá tham khảo",
+      saved: "Tiết kiệm", compared: "so với giá tham khảo",
+      webDeveloper: "Người làm web", adminContact: "Liên hệ quản trị viên",
+      customerSupport: "Chăm sóc khách hàng",
+      uniqueItem: "Một món đồ duy nhất",
       mainNavLabel: "Điều hướng chính", categoryNavigation: "Danh mục sản phẩm",
       productFilters: "Bộ lọc sản phẩm", close: "Đóng", sortLabel: "Sắp xếp sản phẩm",
+      backToTop: "Lên đầu trang",
       homeLabel: "NotStolen — Trang chủ", promiseLabel: "Cam kết của NotStolen"
     },
     en: {
@@ -128,15 +174,37 @@
       publisher: "Publisher", admin: "Administrator", chooseRole: "Choose a role",
       demoSecurity: "Demo only: accounts and data stay in this browser; do not use a real password.",
       myListings: "Manage", manageSite: "Admin panel", createListing: "Create listing",
+      coupons: "Coupons", createCoupon: "Create coupon", noCoupons: "No coupons yet.",
+      couponCode: "Coupon code",
+      couponPercent: "Discount (%)", couponLimitType: "Usage limit",
+      couponUnlimited: "Unlimited", couponLimited: "Limited uses",
+      couponMaxUses: "Maximum uses", couponScopeHint: "Seller-created coupons apply only to that seller's listings.",
+      couponAllListings: "Applies to all listings", couponOwnListings: "Only this seller's listings",
+      couponActive: "Active", couponInactive: "Disabled", couponUsed: "Used",
+      couponEnable: "Enable coupon", couponDisable: "Disable coupon", couponCreated: "Coupon created.",
+      couponCodeTaken: "That code is already used or reserved.",
+      couponCodeFormat: "Use 3–24 characters: letters, numbers, hyphens, or underscores.",
+      couponPercentInvalid: "Discount percentage must be from 1 to 100.",
+      couponLimitInvalid: "Maximum uses must be a positive whole number.",
+      couponNotApplicable: "This coupon does not apply to any items in this order.",
       editListing: "Edit listing", saveListing: "Save listing", cancel: "Cancel",
       listingName: "Product name", description: "Description", categoryField: "Category",
       priceField: "Price (VND)", comparePriceField: "Reference price (VND)",
-      conditionField: "Condition grade", conditionDetails: "Condition details",
+      conditionField: "Condition / quality grade", conditionDetails: "Condition details",
       damageLocation: "Damage/scratch location and details", warrantyField: "Warranty",
       photoFiles: "Photos of this exact item", choosePhotos: "Choose photos",
       connectImageFolder: "Choose project folder for photos", imageFolderReady: "Project image folder connected",
       imageFolderFallback: "Photos are stored in this browser, not in the project folder.",
       folderSavingHint: "Choose the FINAL project root; photos go to product/<listing-id>/itsresources/.",
+      connectProjectData: "Connect project folder for automatic data saves",
+      portableProjectData: "Portable project data",
+      projectDataConnected: "Project folder connected; changes sync automatically",
+      exportProjectData: "Download portable project data",
+      projectDataHelp: "Connect the FINAL project root for automatic saves. If you download the file, replace JS/project-data.js with it before sharing the whole folder. Photos transfer only if saved in the project folder. It contains account data; share it only with people you trust.",
+      projectDataSaved: "Project data saved to JS/project-data.js.",
+      projectDataSaveFailed: "Could not sync data to the project folder. Reconnect or download the data file.",
+      projectDataPhotoWarning: "Data saved; photos stored only in this browser will not travel with the project.",
+      photoLoadError: "A listing photo could not be loaded; showing the fallback illustration.",
       publisherLabel: "Publisher", publisherReputation: "Publisher reputation",
       publisherReviews: "publisher reviews", reviewPublisher: "Review publisher",
       comments: "Comments", commentPlaceholder: "Share a comment...", postComment: "Post comment",
@@ -150,6 +218,7 @@
       listings: "Listings", categories: "Categories", settings: "Settings",
       addCategory: "Add category", categoryNameVi: "Category name (Vietnamese)",
       categoryNameEn: "Category name (English)", categoryKeywords: "Search keywords",
+      fixedCategory: "Built-in category",
       archive: "Archive", restore: "Restore", makePublisher: "Promote to publisher",
       makeCustomer: "Change to customer", currentPassword: "Current password",
       removeListing: "Remove listing", removeAccount: "Deactivate account",
@@ -174,11 +243,32 @@
       enter: "Enter details", noComments: "No comments yet.", samplePublisherReview: "This publisher has no new reviews yet.",
       unverifiedReview: "Demo review; transaction not verified",
       damageNotListed: "The publisher has not provided damage details.", usernameTaken: "That username is already taken.",
-      photoLimit: "Choose up to 6 photos per listing, with a maximum of 8 MB each.",
-      photoRequired: "Select at least one real photo of the item.",
+      photoLimit: "Choose up to 10 photos per listing, with a maximum of 8 MB each.",
       deletePermanently: "Delete permanently", reviewTitle: "Publisher review",
       operationFailed: "The action could not be completed.", itemAlreadyInCart: "This unique item is already in your cart.",
+      gradeLikeNew: "Like new", gradeVeryGood: "Very good", gradeGood: "Good", gradeFair: "Fair", gradePoor: "Poor",
+      buyNow: "Buy now", addPhotos: "Add / replace product photos", maxPhotos: "Up to 10 photos, maximum 8 MB each.",
+      detailBack: "Back to listings", contactPublisher: "Contact publisher",
+      inquiryName: "Your name", inquiryMessage: "Message", sendInquiry: "Send message",
+      inquirySent: "Message saved in this browser.", inquiryInbox: "Buyer inquiries",
+      publisherVerify: "Request seller verification", publisherVerifyPending: "Waiting for admin verification",
+      publisherVerified: "Seller account verified", approvePublisher: "Verify seller",
+      orders: "Saved orders", noOrders: "No saved orders yet.",
+      orderBuyer: "Buyer", orderRecipient: "Recipient", orderPhone: "Phone number",
+      deliveryAddress: "Delivery address", voucher: "Voucher / coupon code",
+      voucherHint: "Use NS10 or a code shared by the admin/seller. Seller coupons apply only to their listings.", originalPrice: "Listed price",
+      couponDiscount: "Voucher discount", tax: "Estimated tax (8%)",
+      shippingFee: "Shipping", insurance: "Item insurance (1%)",
+      orderTotal: "Order total", placeOrder: "Save and confirm demo order",
+      orderSaved: "Order saved in this browser.",
+      orderSaveFailed: "The order could not be saved to this browser.",
+      orderDemoNote: "Illustrative estimate only; no real payment or delivery is made.",
+      invalidCoupon: "This code is invalid, disabled, or has no uses remaining.",
+      itemTotal: "Item total", orderNumber: "Order ID", orderDate: "Order date",
+      guestBuyer: "Guest", publisherContactNote: "Messages are saved in this browser and are not sent through a server.",
       browseCategories: "Browse",
+      categoryScrollNext: "Scroll to more categories",
+      categoryScrollPrevious: "Scroll to previous categories",
       shopBanner: "Good gear, honest prices.<br><span>Ready for another life.</span>",
       shopBannerText: "Browse each individual item and read its description and publisher reviews before choosing.",
       introProofTitle: "One listing for each physical item",
@@ -196,8 +286,8 @@
       favorites: "Saved favorites", filters: "Filters", reset: "Clear",
       maxPrice: "Maximum price", anyPrice: "Any price", under5m: "Under ₫5m",
       under10m: "Under ₫10m", under20m: "Under ₫20m", searchShortcut: "Ctrl K",
-      condition: "Condition", allConditions: "Any condition", conditionA: "A — Like new",
-      conditionB: "B — Great", conditionC: "C — Good", filterTip: "Read the description and review the publisher-provided photos before choosing.",
+      condition: "Condition / quality", allConditions: "Any condition",
+      filterTip: "Read the description and review the publisher-provided photos before choosing.",
       sortBy: "Sort:", sortFeatured: "Featured", sortPriceLow: "Price: low to high",
       sortPriceHigh: "Price: high to low", sortName: "Name A–Z",
       emptyTitle: "No matching products", emptyText: "Try a different search or loosen your filters.",
@@ -208,20 +298,18 @@
       promisePoint3: "Report suspicious listings",
       footerLine: "Good things last longer. Thanks for choosing a more thoughtful way to shop.",
       demoLabel: "· Learning demo", add: "Add to cart", added: "Added to cart",
-      popular: "POPULAR", goodDeal: "GREAT VALUE", condShortA: "LIKE NEW",
-      condShortB: "GREAT", condShortC: "GOOD", categoryAll: "All",
+      popular: "POPULAR", goodDeal: "GREAT VALUE", categoryAll: "All",
       categoryPhones: "Phones", categoryLaptops: "Laptops", categoryTablets: "Tablets",
       categoryAudio: "Audio", categoryCameras: "Cameras", categoryAccessories: "Accessories",
       itemCount: "products", sellerInspected: "✓ Inspected", yourBag: "YOUR BAG",
       cartEmpty: "Your cart is empty. Find something you love!", subtotal: "Subtotal",
       shipping: "Shipping", free: "Free", total: "Total",
       checkout: "Continue to checkout", demoDisclaimer: "Demo only: no payment details are collected and no real order is placed.",
-      remove: "Remove item", decrease: "Decrease quantity", increase: "Increase quantity",
+      remove: "Remove item",
       detailCondition: "Condition details", detailSeller: "Seller", detailWarranty: "Warranty",
       referencePrice: "Similar product reference", similarProducts: "Similar products",
-      customerReviews: "Sample reviews", reviewWord: "reviews", sampleReview: "As described, carefully checked, and working great.",
       checkoutTitle: "Review demo order", checkoutIntro: "Review your cart before confirming this demo checkout.",
-      confirmDemo: "Confirm demo order", demoOrderTitle: "Demo checkout complete!",
+      demoOrderTitle: "Demo checkout complete!",
       demoOrderText: "This is a sample confirmation for the assignment. No real order or payment has been created.",
       continueShopping: "Continue shopping", cartCountLabel: "items in cart",
       themeLight: "Switch to light mode", themeDark: "Switch to dark mode",
@@ -229,21 +317,39 @@
       itemRemoved: "Product removed from cart", favoriteAdded: "Added to favorites",
       favoriteRemoved: "Removed from favorites", favoritesOnly: "Showing saved favorites",
       categoryLabel: "Category", noSimilar: "Reference price based on a new product in this segment.",
-      stock: "Only", stockUnit: "left", saved: "Save", compared: "vs. reference price",
+      saved: "Save", compared: "vs. reference price",
+      webDeveloper: "Web developer", adminContact: "Administrator contacts",
+      customerSupport: "Customer support",
+      uniqueItem: "One unique item",
       mainNavLabel: "Main navigation", categoryNavigation: "Product categories",
       productFilters: "Product filters", close: "Close", sortLabel: "Sort products",
+      backToTop: "Back to top",
       homeLabel: "NotStolen — Home", promiseLabel: "NotStolen's promise"
     }
   };
   const allCategory = { id: "all", name: { vi: "Tất cả", en: "All" }, keywords: "" };
+  const miscCategory = { id: "misc", name: { vi: "Khác", en: "Misc" }, keywords: "" };
   const visualBackground = {
     coral: "#f2ded4", lilac: "#e5e2ef", blue: "#dce9ec", mint: "#dcece3",
     sand: "#ebe3d5", cream: "#e9e7dc", slate: "#dce1e2", rose: "#f0e2df"
   };
   const visualGlyph = { phone: "▯", laptop: "▱", headphones: "◖", tablet: "▯", camera: "●", earbuds: "♪", monitor: "▱", watch: "◉" };
-  const categoryGlyph = { all: "▦", phones: "▯", laptops: "▱", tablets: "▯", audio: "◖", cameras: "◉", accessories: "⌚" };
+  const categoryGlyph = { all: "🛍️", phones: "📱", laptops: "💻", tablets: "📟", audio: "🎧", cameras: "📷", accessories: "⌚", misc: "📦" };
+  const portableDataProperties = {
+    categories: "categories",
+    listings: "listings",
+    orders: "orders",
+    users: "users",
+    reports: "reports",
+    coupons: "coupons",
+    "publisher-reviews": "publisherReviews",
+    "user-carts": "userCarts"
+  };
+  let projectDataWriteChain = Promise.resolve();
+  let projectDataWriteWarningShown = false;
   const ui = {
     categoryList: document.getElementById("categoryList"),
+    categoryScrollNext: document.getElementById("categoryScrollNext"),
     productGrid: document.getElementById("productGrid"),
     resultCount: document.getElementById("resultCount"),
     emptyState: document.getElementById("emptyState"),
@@ -267,7 +373,8 @@
     workflowKicker: document.getElementById("workflowKicker"),
     workflowTitle: document.getElementById("workflowTitle"),
     workflowContent: document.getElementById("workflowContent"),
-    toast: document.getElementById("toast")
+    toast: document.getElementById("toast"),
+    backToTop: document.getElementById("backToTop")
   };
   const state = {
     locale: loadSaved("notstolen-locale", loadSaved("dungtot-locale", "vi")),
@@ -278,32 +385,58 @@
     favoritesOnly: false,
     selectedProduct: null,
     toastTimer: null,
-    categories: loadSaved("notstolen-categories", window.STORE_CATEGORIES),
-    listings: loadSaved("notstolen-listings", window.STORE_PRODUCTS),
-    users: loadSaved("notstolen-users", []),
-    reports: loadSaved("notstolen-reports", []),
-    publisherReviews: loadSaved("notstolen-publisher-reviews", []),
-    userCarts: loadSaved("notstolen-user-carts", {}),
+    categories: loadProjectData("categories", window.STORE_CATEGORIES),
+    listings: loadProjectData("listings", window.STORE_PRODUCTS),
+    orders: loadProjectData("orders", []),
+    users: loadProjectData("users", []),
+    reports: loadProjectData("reports", []),
+    coupons: loadProjectData("coupons", []),
+    publisherReviews: loadProjectData("publisherReviews", []),
+    userCarts: loadProjectData("userCarts", {}),
     favorites: loadSaved("notstolen-favorites", loadSaved("dungtot-favorites", [])),
     currentUserId: loadSaved("notstolen-session", null),
     imageFolderConnected: false,
+    projectDataConnected: false,
     imageUrls: {},
+    failedImageIds: new Set(),
+    imageFallbackAttemptedIds: new Set(),
+    imageFallbackLoadingIds: new Set(),
     loadingImageIds: new Set(),
     editingListingId: null,
     temporaryImageUrls: []
   };
-  const products = state.listings;
-  state.cart = state.guestCart;
   if (!dictionary[state.locale]) state.locale = "vi";
   if (!["light", "dark"].includes(state.theme)) state.theme = "light";
   if (!state.cart || Array.isArray(state.cart) || typeof state.cart !== "object") state.cart = {};
   if (!Array.isArray(state.favorites)) state.favorites = [];
   if (!Array.isArray(state.categories)) state.categories = window.STORE_CATEGORIES;
+  state.categories = state.categories.filter((category) => category && category.id !== miscCategory.id);
   if (!Array.isArray(state.listings)) state.listings = window.STORE_PRODUCTS;
   if (!Array.isArray(state.users)) state.users = [];
   if (!Array.isArray(state.reports)) state.reports = [];
+  if (!Array.isArray(state.coupons)) state.coupons = [];
   if (!Array.isArray(state.publisherReviews)) state.publisherReviews = [];
+  if (!Array.isArray(state.orders)) state.orders = [];
   if (!state.userCarts || typeof state.userCarts !== "object") state.userCarts = {};
+  const products = state.listings;
+  const defaultPhotos = new Map(window.STORE_PRODUCTS.map((product) => [product.id, product.photoRefs]));
+  const controllerPhoto = {
+    id: "catalog-ps5-controller", name: "SP1.jpg", path: "images/SP1.jpg", storage: "project"
+  };
+  let listingPhotosMigrated = false;
+  products.forEach((product) => {
+    const productName = product.name ? Object.values(product.name).join(" ") : "";
+    const photos = defaultPhotos.get(product.id) ||
+      (/ps5|playstation[\s-]*5/i.test(`${product.id} ${productName}`) ? [controllerPhoto] : null);
+    if ((!Array.isArray(product.photoRefs) || !product.photoRefs.length) && photos && photos.length) {
+      product.photoRefs = photos.map((photo) => ({ ...photo }));
+      listingPhotosMigrated = true;
+    }
+  });
+  if (listingPhotosMigrated) saveState("listings", products);
+  state.checkoutItems = [];
+  state.checkoutFromCart = false;
+  state.cart = state.guestCart;
 
   function loadSaved(key, fallback) {
     try {
@@ -315,12 +448,81 @@
     }
   }
 
+  function loadProjectData(property, fallback) {
+    const projectData = window.NOTSTOLEN_PROJECT_DATA;
+    if (projectData && Object.prototype.hasOwnProperty.call(projectData, property)) {
+      return projectData[property];
+    }
+    const storageKey = property.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
+    return loadSaved(`notstolen-${storageKey}`, fallback);
+  }
+
+  function portableProjectSnapshot() {
+    return {
+      version: 1,
+      categories: state.categories.filter((category) => category.id !== miscCategory.id),
+      listings: state.listings,
+      orders: state.orders,
+      users: state.users,
+      reports: state.reports,
+      coupons: state.coupons,
+      publisherReviews: state.publisherReviews,
+      userCarts: state.userCarts
+    };
+  }
+
+  function portableProjectScript() {
+    return `window.NOTSTOLEN_PROJECT_DATA = JSON.parse(${JSON.stringify(JSON.stringify(portableProjectSnapshot()))});\n`;
+  }
+
+  async function writePortableProjectData() {
+    const result = await window.NotStolenImages.writeProjectFile("JS/project-data.js", portableProjectScript());
+    if (!result.saved) throw new Error(t("projectDataSaveFailed"));
+  }
+
+  function hasBrowserOnlyPhotos() {
+    return state.listings.some((listing) =>
+      (listing.photoRefs || []).some((reference) => reference.storage !== "project" || !reference.path)
+    );
+  }
+
+  function queueProjectDataSave() {
+    if (!state.projectDataConnected) return;
+    projectDataWriteChain = projectDataWriteChain.catch(() => {})
+      .then(writePortableProjectData)
+      .then(() => { projectDataWriteWarningShown = false; })
+      .catch((error) => {
+        console.error("Could not save portable project data.", error);
+        if (!projectDataWriteWarningShown) {
+          projectDataWriteWarningShown = true;
+          showToast(t("projectDataSaveFailed"));
+        }
+      });
+  }
+
+  function downloadPortableProjectData() {
+    const blob = new Blob([portableProjectScript()], { type: "text/javascript" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "project-data.js";
+    document.body.append(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
   function save(key, value) {
     try {
       localStorage.setItem(key, JSON.stringify(value));
+      if (Object.prototype.hasOwnProperty.call(portableDataProperties, key.slice("notstolen-".length))) {
+        queueProjectDataSave();
+      }
+      return true;
     } catch (error) {
       console.error(`Unable to save setting "${key}".`, error);
       showToast(state.locale === "vi" ? "Không thể lưu cài đặt trên trình duyệt này." : "This browser could not save your setting.");
+      return false;
     }
   }
 
@@ -357,8 +559,9 @@
   }
 
   function categoryName(id) {
+    if (id === miscCategory.id) return miscCategory.name[state.locale];
     const category = state.categories.find((entry) => entry.id === id);
-    if (!category) return state.locale === "vi" ? "Khác" : "Other";
+    if (!category) return miscCategory.name[state.locale];
     return category.name[state.locale] || category.name.vi;
   }
 
@@ -389,7 +592,7 @@
   }
 
   function publisherInfo(product) {
-    const publisher = product.publisher || { id: "unknown", rating: product.rating || 0, reviews: product.reviews || 0 };
+    const publisher = product.publisher || { id: "unknown", rating: 0, reviews: 0 };
     const reviews = state.publisherReviews.filter((review) =>
       review.publisherId === publisher.id && !state.users.some((user) => user.id === review.userId && user.archived)
     );
@@ -441,6 +644,30 @@
     if (!ui.workflowDialog.open) ui.workflowDialog.showModal();
   }
 
+  function renderRoute() {
+    const route = window.location.hash.slice(1);
+    const homePage = document.getElementById("homePage");
+    ui.detailDialog.hidden = true;
+    ui.checkoutDialog.hidden = true;
+    homePage.hidden = route.startsWith("listing/") || route === "checkout";
+    if (route.startsWith("listing/")) {
+      const listingId = decodeURIComponent(route.slice("listing/".length));
+      const listing = products.find((item) => item.id === listingId && !item.archived);
+      if (listing) {
+        renderProductDetail(listingId);
+      } else {
+        homePage.hidden = false;
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+    } else if (route === "checkout" && state.checkoutItems.length) {
+      ui.checkoutDialog.hidden = false;
+      renderCheckout();
+    } else if (route === "checkout") {
+      homePage.hidden = false;
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  }
+
   function normalizeSearch(value) {
     return value.toLocaleLowerCase().normalize("NFD")
       .replace(/[\u0300-\u036f]/g, "")
@@ -448,8 +675,16 @@
   }
 
   function renderArt(product, detail = false) {
-    const image = (product.photoRefs || []).map((reference) => state.imageUrls[reference.id]).find(Boolean);
-    if (image) return `<img class="listing-photo${detail ? " listing-photo-large" : ""}" src="${image}" alt="${safeText(product.name[state.locale] || product.name.vi)}">`;
+    const reference = (product.photoRefs || []).find((item) =>
+      state.imageUrls[item.id] && !state.failedImageIds.has(item.id)
+    ) || (product.photoRefs || []).find((item) =>
+      item.storage === "project" && item.path && !state.failedImageIds.has(item.id)
+    );
+    if (reference) {
+      const url = state.imageUrls[reference.id] ||
+        new URL(reference.path.replace(/\\/g, "/"), window.location.href).href;
+      return `<img class="listing-photo${detail ? " listing-photo-large" : ""}" data-listing-photo="${safeText(reference.id)}" src="${url}" alt="${safeText(product.name[state.locale] || product.name.vi)}">`;
+    }
     return `<div class="product-art ${product.visual || "phone"}${detail ? " product-art-large" : ""}" aria-hidden="true" style="--product-bg:${visualBackground[product.color] || "#e3e7df"}"><span>${visualGlyph[product.visual] || "◈"}</span></div>`;
   }
 
@@ -477,9 +712,8 @@
     document.title = "NotStolen — " + (state.locale === "vi" ? "Mua bán minh bạch" : "Transparent marketplace");
     document.querySelector('meta[name="theme-color"]').content = state.theme === "dark" ? "#171d1a" : "#f3f4f4";
     const user = currentUser();
-    ui.accountButton.innerHTML = user
-      ? `<span>${safeText(user.displayName)}</span>`
-      : `<span>${t("signIn")}</span>`;
+    const accountLabel = user ? safeText(user.displayName) : t("signIn");
+    ui.accountButton.innerHTML = `<span class="ui-icon ui-icon-user" aria-hidden="true"></span><span>${accountLabel}</span>`;
     ui.accountButton.setAttribute("aria-label", user ? `${user.displayName} · ${t(user.role)}` : t("signIn"));
     ui.manageButton.hidden = !user || user.role === "customer";
     if (user && user.role !== "customer") {
@@ -488,13 +722,33 @@
   }
 
   function renderCategories() {
-    ui.categoryList.innerHTML = [allCategory, ...state.categories.filter((category) => !category.archived)].map((category) => {
+    const categories = [
+      allCategory,
+      ...state.categories.filter((category) => !category.archived && category.id !== miscCategory.id),
+      miscCategory
+    ];
+    ui.categoryList.innerHTML = categories.map((category) => {
       const id = category.id;
       const active = state.category === id;
-      const glyph = categoryGlyph[id] || "◈";
+      const glyph = categoryGlyph[id] || "📦";
       const name = id === "all" ? category.name[state.locale] : categoryName(id);
       return `<button class="category-chip${active ? " active" : ""}" type="button" data-category="${safeText(id)}" aria-pressed="${active}"><span class="category-glyph" aria-hidden="true">${glyph}</span>${safeText(name)}</button>`;
     }).join("");
+    updateCategoryScrollButton();
+  }
+
+  function updateCategoryScrollButton() {
+    const list = ui.categoryList;
+    const isMobile = window.matchMedia("(max-width: 720px)").matches;
+    const hasOverflow = list.scrollWidth > list.clientWidth + 1;
+    const atEnd = list.scrollLeft + list.clientWidth >= list.scrollWidth - 1;
+    ui.categoryScrollNext.hidden = !isMobile || !hasOverflow;
+    ui.categoryScrollNext.dataset.direction = atEnd ? "previous" : "next";
+    ui.categoryScrollNext.textContent = atEnd ? "‹" : "›";
+    ui.categoryScrollNext.setAttribute(
+      "aria-label",
+      t(atEnd ? "categoryScrollPrevious" : "categoryScrollNext")
+    );
   }
 
   function getVisibleProducts() {
@@ -508,7 +762,8 @@
       if (state.favoritesOnly && !state.favorites.includes(product.id)) return false;
       if (product.price > maxPrice || (condition !== "all" && product.condition !== condition)) return false;
       if (!query) return true;
-      const productCategory = state.categories.find((item) => item.id === product.category);
+      const productCategory = state.categories.find((item) => item.id === product.category) ||
+        (product.category === miscCategory.id ? miscCategory : null);
       const searchable = [
         ...Object.values(product.name), ...Object.values(product.description),
         ...Object.values(product.conditionText || {}), ...Object.values(product.damageNotes || {}),
@@ -532,21 +787,23 @@
 
   function productCard(product) {
     const favorited = state.favorites.includes(product.id);
-    const publisher = product.publisher || { id: "unknown", name: product.seller && product.seller.vi ? product.seller.vi : "Publisher", rating: product.rating || 0, reviews: product.reviews || 0 };
+    const publisher = product.publisher || { id: "unknown", name: product.seller && product.seller.vi ? product.seller.vi : "Publisher", rating: 0, reviews: 0 };
     const reputation = publisherInfo(product);
     const condition = product.conditionText && (product.conditionText[state.locale] || product.conditionText.vi);
+    const grade = t(`grade${product.condition[0].toUpperCase()}${product.condition.slice(1)}`);
     return `<article class="product-card">
       <div class="product-visual" style="--product-bg:${visualBackground[product.color]}" data-open-product="${product.id}">
-        <span class="product-tag">${t(`condShort${product.condition}`)}</span>${renderArt(product)}
+        <span class="product-tag">${grade}</span>${renderArt(product)}
         <span class="condition-tag">${safeText(condition || "")}</span>
         <button class="favorite-button${favorited ? " active" : ""}" type="button" data-favorite="${product.id}" aria-label="${favorited ? t("favoriteRemoved") : t("favoriteAdded")}" aria-pressed="${favorited}">${favorited ? "♥" : "♡"}</button>
       </div>
       <div class="product-info">
-        <div class="product-meta"><span>${safeText(categoryName(product.category))}</span><span class="rating">★ ${reputation.rating} (${reputation.count})</span></div>
+        <div class="product-meta"><span>${safeText(categoryName(product.category))} · ${grade}</span><span class="rating">★ ${reputation.rating} (${reputation.count})</span></div>
         <h3 class="product-name"><button type="button" data-open-product="${product.id}">${safeText(productText(product, "name"))}</button></h3>
         <p class="product-description">${safeText(productText(product, "description"))}</p>
         <div class="product-price-row"><strong class="product-price">${money(product.price)}</strong><span class="product-compare">${money(product.comparePrice)}</span><span class="product-saving">-${discountPercent(product)}%</span></div>
-        <div class="product-card-footer"><span class="seller-label">${t("publisherLabel")}: ${safeText(publisher.name || publisher.username || "")}</span><div class="card-action"><span class="stock-label">★ ${reputation.rating}</span><button class="add-button" type="button" data-add="${product.id}" aria-label="${t("add")}: ${safeText(productText(product, "name"))}">+</button></div></div>
+        <div class="product-card-footer"><span class="seller-label">${t("publisherLabel")}: ${safeText(publisher.name || publisher.username || "")}</span></div>
+        <div class="card-action"><button class="secondary-button" type="button" data-add="${product.id}">${t("add")}</button><button class="primary-button" type="button" data-buy-now="${product.id}">${t("buyNow")}</button></div>
       </div>
     </article>`;
   }
@@ -565,23 +822,22 @@
 
   async function loadVisibleImages(visible) {
     if (!window.NotStolenImages) return;
+    let updated = false;
     for (const product of visible) {
       for (const reference of product.photoRefs || []) {
-        if (state.imageUrls[reference.id] || state.loadingImageIds.has(reference.id)) continue;
+        if (state.imageUrls[reference.id] || state.failedImageIds.has(reference.id) || state.loadingImageIds.has(reference.id)) continue;
         state.loadingImageIds.add(reference.id);
         try {
-          const url = await window.NotStolenImages.getImageUrl(reference.id);
+          const url = await window.NotStolenImages.getImageUrl(reference.id, reference.path, reference.storage);
           if (url) {
             state.imageUrls[reference.id] = url;
+            updated = true;
             if (state.editingListingId === product.id) {
               const preview = document.getElementById("photoPreview");
               if (preview && !preview.querySelector(`[data-photo-ref="${reference.id}"]`)) {
                 preview.insertAdjacentHTML("beforeend", `<img data-photo-ref="${safeText(reference.id)}" src="${url}" alt="${safeText(reference.name)}">`);
               }
             }
-            renderProducts();
-            if (state.selectedProduct === product.id && ui.detailDialog.open) openProduct(product.id);
-            return;
           }
         } catch (error) {
           console.error(`Could not load listing image ${reference.id}.`, error);
@@ -589,6 +845,10 @@
         } finally {
           state.loadingImageIds.delete(reference.id);
         }
+      }
+      if (updated) {
+        renderProducts();
+        if (state.selectedProduct && !ui.detailDialog.hidden) renderProductDetail(state.selectedProduct);
       }
     }
   }
@@ -601,13 +861,13 @@
   }
 
   function cartQuantity() {
-    return Object.values(state.cart).reduce((sum, quantity) => sum + quantity, 0);
+    return Object.keys(state.cart).length;
   }
 
   function cartTotal() {
-    return Object.entries(state.cart).reduce((sum, [id, quantity]) => {
+    return Object.keys(state.cart).reduce((sum, id) => {
       const product = products.find((item) => item.id === id);
-      return sum + (product ? product.price * quantity : 0);
+      return sum + (product ? product.price : 0);
     }, 0);
   }
 
@@ -619,11 +879,11 @@
       showToast(t("accessDenied"));
       return;
     }
-    if ((state.cart[id] || 0) >= product.stock) {
+    if (state.cart[id]) {
       showToast(t("itemAlreadyInCart"));
       return;
     }
-    state.cart[id] = Math.min(product.stock, (state.cart[id] || 0) + 1);
+    state.cart[id] = 1;
     if (currentUser()) {
       state.userCarts[currentUser().id] = state.cart;
       saveState("userCarts", state.userCarts);
@@ -638,26 +898,25 @@
   function renderCart() {
     ui.cartCount.textContent = String(cartQuantity());
     ui.checkoutButton.disabled = cartQuantity() === 0;
-    const entries = Object.entries(state.cart).filter(([, quantity]) => quantity > 0);
+    const entries = Object.keys(state.cart).filter((id) => state.cart[id] > 0);
     if (!entries.length) {
       ui.cartItems.innerHTML = `<p class="cart-empty">${t("cartEmpty")}</p>`;
       ui.cartSummary.innerHTML = "";
       return;
     }
-    ui.cartItems.innerHTML = entries.map(([id, quantity]) => {
+    ui.cartItems.innerHTML = entries.map((id) => {
       const product = products.find((item) => item.id === id);
       if (!product) return "";
       return `<div class="cart-item">
         <div class="cart-thumb" style="--product-bg:${visualBackground[product.color]}">${renderArt(product)}</div>
         <div><p class="cart-item-name">${safeText(productText(product, "name"))}</p><span class="cart-item-price">${money(product.price)}</span>
-          <div class="quantity-control"><button type="button" data-quantity="-1" data-id="${id}" aria-label="${t("decrease")}">−</button><span>${quantity}</span><button type="button" data-quantity="1" data-id="${id}" aria-label="${t("increase")}" ${quantity >= product.stock ? "disabled" : ""}>+</button></div>
+          <div class="unique-item-label">${t("uniqueItem")}</div>
         </div>
         <button class="remove-item" type="button" data-remove="${id}" aria-label="${t("remove")}">×</button>
       </div>`;
     }).join("");
-    ui.cartSummary.innerHTML = `<div class="summary-row"><span>${t("subtotal")}</span><span>${money(cartTotal())}</span></div>
-      <div class="summary-row"><span>${t("shipping")}</span><span>${t("free")}</span></div>
-      <div class="summary-row total"><span>${t("total")}</span><span>${money(cartTotal())}</span></div>`;
+    ui.cartSummary.innerHTML = `<div class="summary-row total"><span>${t("subtotal")}</span><span>${money(cartTotal())}</span></div>
+      <p class="demo-notice">${t("orderDemoNote")}</p>`;
   }
 
   function comparisonBlock(product) {
@@ -674,9 +933,25 @@
       openSignIn();
       return;
     }
+    const publisherStatus = user.role === "publisher"
+      ? `<span>${t("publisherVerified")}</span>`
+      : user.publisherRequest
+        ? `<span>${t("publisherVerifyPending")}</span>`
+        : `<button class="secondary-button" type="button" data-action="request-publisher">${t("publisherVerify")}</button>`;
+    const orders = state.orders.filter((order) => order.buyerId === user.id);
+    const orderSummary = orders.length
+      ? orders.slice(0, 5).map((order) => `<details class="order-history-item"><summary><strong>${safeText(order.id)}</strong><span>${new Date(order.createdAt).toLocaleDateString(state.locale === "vi" ? "vi-VN" : "en-US")} · ${order.items.length} · ${money(order.total)}</span></summary>
+          <p>${t("orderBuyer")}: ${safeText(order.buyer)} · ${t("orderRecipient")}: ${safeText(order.recipient)} · ${t("orderPhone")}: ${safeText(order.phone)}</p>
+          <p>${t("deliveryAddress")}: ${safeText(order.address)}</p>
+          ${order.couponCode ? `<p>${t("voucher")}: ${safeText(order.couponCode)}</p>` : ""}
+          ${order.items.map((item) => `<div class="order-history-line"><strong>${safeText(item.name)}</strong><span>${t("originalPrice")}: ${money(item.originalPrice)} · ${t("couponDiscount")}: ${money(item.discount)} · ${t("shippingFee")}: ${money(item.shipping)} · ${t("tax")}: ${money(item.tax)} · ${t("insurance")}: ${money(item.insurance)} · ${t("itemTotal")}: ${money(item.total)}</span></div>`).join("")}
+        </details>`).join("")
+      : `<p class="empty-review">${t("noOrders")}</p>`;
     openWorkflow(user.displayName, t("accountDemoOnly"), `<div class="account-summary">
       <strong>${safeText(user.username)}</strong><span>${t(user.role)}</span>
       <small>${t("publisherSince")}: ${new Date(user.createdAt).toLocaleDateString(state.locale === "vi" ? "vi-VN" : "en-US")}</small>
+      ${publisherStatus}
+      <div class="manager-section"><h3>${t("orders")}</h3>${orderSummary}</div>
       <button class="secondary-button" type="button" data-action="sign-out">${t("signOut")}</button>
     </div><p class="demo-notice">${t("demoSecurity")}</p>`);
   }
@@ -696,7 +971,6 @@
       <label>${t("displayName")}<input name="displayName" required maxlength="60" autocomplete="name"></label>
       <label>${t("username")}<input name="username" required minlength="3" maxlength="24" autocomplete="username"></label>
       <label>${t("password")}<input name="password" type="password" required minlength="6" autocomplete="new-password"></label>
-      <label>${t("role")}<select name="role" required><option value="customer">${t("customer")}</option><option value="publisher">${t("publisher")}</option></select></label>
       <p class="form-message" data-form-message></p><button class="primary-button" type="submit">${t("register")}</button>
       <button class="text-button" type="button" data-action="sign-in">${t("signIn")}</button>
       <p class="demo-notice">${t("demoSecurity")}</p>
@@ -720,7 +994,7 @@
         : `<input name="${key}${code}" required maxlength="100" placeholder="${lang}" value="${safeText(fieldValue(key, code))}">`;
       return `<fieldset><legend>${label}</legend><div class="language-fields">${input("vi", "Tiếng Việt")}${input("en", "English")}</div></fieldset>`;
     };
-    const categoryOptions = state.categories.filter((category) => !category.archived).map((category) =>
+    const categoryOptions = [...state.categories.filter((category) => !category.archived), miscCategory].map((category) =>
       `<option value="${safeText(category.id)}" ${product && product.category === category.id ? "selected" : ""}>${safeText(categoryName(category.id))}</option>`
     ).join("");
     const existingPhotos = (product ? product.photoRefs || [] : []).map((reference) => state.imageUrls[reference.id]
@@ -730,17 +1004,19 @@
       ${langFields("name", t("listingName"), false)}
       ${langFields("description", t("description"), true)}
       <label>${t("categoryField")}<select name="category" required>${categoryOptions}</select></label>
-      <div class="form-columns"><label>${t("priceField")}<input name="price" type="number" min="1" step="1000" required value="${product ? product.price : ""}"></label>
-        <label>${t("comparePriceField")}<input name="comparePrice" type="number" min="1" step="1000" required value="${product ? product.comparePrice : ""}"></label></div>
+      <div class="form-columns"><label>${t("priceField")}<input name="price" type="number" min="1" step="1" required value="${product ? product.price : ""}"></label>
+        <label>${t("comparePriceField")}<input name="comparePrice" type="number" min="1" step="1" required value="${product ? product.comparePrice : ""}"></label></div>
       <label>${t("conditionField")}<select name="condition" required>
-        <option value="A" ${product && product.condition === "A" ? "selected" : ""}>${t("conditionA")}</option>
-        <option value="B" ${product && product.condition === "B" ? "selected" : ""}>${t("conditionB")}</option>
-        <option value="C" ${product && product.condition === "C" ? "selected" : ""}>${t("conditionC")}</option>
+        <option value="likeNew" ${product && product.condition === "likeNew" ? "selected" : ""}>${t("gradeLikeNew")}</option>
+        <option value="veryGood" ${product && product.condition === "veryGood" ? "selected" : ""}>${t("gradeVeryGood")}</option>
+        <option value="good" ${product && product.condition === "good" ? "selected" : ""}>${t("gradeGood")}</option>
+        <option value="fair" ${product && product.condition === "fair" ? "selected" : ""}>${t("gradeFair")}</option>
+        <option value="poor" ${product && product.condition === "poor" ? "selected" : ""}>${t("gradePoor")}</option>
       </select></label>
       ${langFields("condition", t("conditionDetails"), true)}
       ${langFields("damage", t("damageLocation"), true)}
       <label>${t("warrantyField")}<div class="language-fields"><input name="warrantyvi" placeholder="Tiếng Việt" value="${safeText(product && product.warranty ? product.warranty.vi : "")}"><input name="warrantyen" placeholder="English" value="${safeText(product && product.warranty ? product.warranty.en : "")}"></div></label>
-      <label>${t("photoFiles")}<input name="photos" type="file" accept="image/*" multiple ${product ? "" : "required"}></label>
+      <label>${t("photoFiles")}<input name="photos" type="file" accept="image/*" multiple></label>
       <div class="photo-preview" id="photoPreview">${existingPhotos}</div>
       <div class="photo-preview" id="newPhotoPreview"></div>
       <button class="secondary-button" type="button" data-action="connect-image-folder">${t(state.imageFolderConnected ? "imageFolderReady" : "connectImageFolder")}</button>
@@ -786,6 +1062,33 @@
     </form>`);
   }
 
+  function renderCouponManager(user) {
+    const coupons = state.coupons.filter((coupon) =>
+      coupon && (user.role === "admin" || coupon.createdBy === user.id)
+    );
+    const rows = coupons.length ? coupons.slice().reverse().map((coupon) => {
+      const owner = state.users.find((account) => account.id === coupon.createdBy);
+      const usageLimit = Number.isSafeInteger(coupon.usageLimit) && coupon.usageLimit > 0
+        ? `${Number(coupon.usedCount) || 0} / ${coupon.usageLimit}`
+        : `${Number(coupon.usedCount) || 0} · ${t("couponUnlimited")}`;
+      const scope = coupon.publisherId ? t("couponOwnListings") : t("couponAllListings");
+      const action = coupon.builtIn ? "" : `<button class="secondary-button" type="button" data-action="toggle-coupon" data-coupon-id="${safeText(coupon.id)}">${t(coupon.active ? "couponDisable" : "couponEnable")}</button>`;
+      return `<div class="manage-row">
+        <div><strong>${safeText(coupon.code)} · ${Number(coupon.percent)}%</strong><small>${scope} · ${t("couponUsed")}: ${usageLimit} · ${t(coupon.active ? "couponActive" : "couponInactive")}${user.role === "admin" && owner ? ` · ${safeText(owner.displayName)}` : ""}</small></div>
+        <div class="manage-actions">${action}</div>
+      </div>`;
+    }).join("") : `<p class="empty-review">${t("noCoupons")}</p>`;
+    return `<div class="manager-section"><h3>${t("coupons")}</h3>
+      <form data-form="coupon" class="stack-form coupon-form">
+        <label>${t("couponCode")}<input name="code" required maxlength="24" autocomplete="off"></label>
+        <label>${t("couponPercent")}<input name="percent" type="number" min="1" max="100" step="1" required></label>
+        <label>${t("couponLimitType")}<select name="limitType"><option value="unlimited">${t("couponUnlimited")}</option><option value="limited">${t("couponLimited")}</option></select></label>
+        <label data-coupon-limit hidden>${t("couponMaxUses")}<input name="usageLimit" type="number" min="1" step="1"></label>
+        <p class="demo-notice">${t(user.role === "admin" ? "couponAllListings" : "couponScopeHint")}</p>
+        <p class="form-message" data-form-message></p><button class="primary-button" type="submit">${t("createCoupon")}</button>
+      </form>${rows}</div>`;
+  }
+
   function renderManagement() {
     const user = currentUser();
     if (!user || (user.role !== "admin" && user.role !== "publisher")) return showToast(t("accessDenied"));
@@ -793,17 +1096,20 @@
     if (user.role !== "admin") {
       ui.workflowContent.innerHTML = `<p class="demo-notice">${t("demoSecurity")}</p>
         <button class="primary-button" type="button" data-action="new-listing">${t("createListing")}</button>
-        <h3>${t("myListings")}</h3>${renderListingTable(ownListings, false)}`;
+        <h3>${t("myListings")}</h3>${renderListingTable(ownListings, false)}
+        ${renderCouponManager(user)}`;
       return;
     }
 
-    const categoryRows = state.categories.map((category) => `<div class="manage-row">
-      <div><strong>${safeText(categoryName(category.id))}</strong><small>${safeText(category.id)} · ${safeText(category.keywords)}</small></div>
-      <button class="secondary-button" type="button" data-action="toggle-category" data-category-id="${safeText(category.id)}">${category.archived ? t("restore") : t("archive")}</button>
-    </div>`).join("");
+    const categoryRows = [...state.categories, miscCategory].map((category) => {
+      const fixed = category.id === miscCategory.id;
+      const detail = fixed ? t("fixedCategory") : `${safeText(category.id)} · ${safeText(category.keywords || "")}`;
+      const action = fixed ? "" : `<button class="secondary-button" type="button" data-action="toggle-category" data-category-id="${safeText(category.id)}">${category.archived ? t("restore") : t("archive")}</button>`;
+      return `<div class="manage-row"><div><strong>${safeText(categoryName(category.id))}</strong><small>${detail}</small></div>${action}</div>`;
+    }).join("");
     const accountRows = state.users.map((account) => `<div class="manage-row">
-      <div><strong>${safeText(account.displayName)}</strong><small>${safeText(account.username)} · ${t(account.role)} · ${account.archived ? t("archived") : t("active")}</small></div>
-      <div class="manage-actions">${account.id === user.id ? "" : `<button class="secondary-button" type="button" data-action="${account.role === "publisher" ? "demote-user" : "promote-user"}" data-user-id="${safeText(account.id)}">${t(account.role === "publisher" ? "makeCustomer" : "makePublisher")}</button><button class="secondary-button" type="button" data-action="toggle-user" data-user-id="${safeText(account.id)}">${account.archived ? t("restore") : t("removeAccount")}</button>`}</div>
+      <div><strong>${safeText(account.displayName)}</strong><small>${safeText(account.username)} · ${t(account.role)} · ${account.archived ? t("archived") : t("active")}${account.publisherRequest ? ` · ${t("publisherVerifyPending")}` : ""}</small></div>
+      <div class="manage-actions">${account.id === user.id ? "" : `<button class="secondary-button" type="button" data-action="${account.publisherRequest ? "approve-publisher" : account.role === "publisher" ? "demote-user" : "promote-user"}" data-user-id="${safeText(account.id)}">${t(account.publisherRequest ? "approvePublisher" : account.role === "publisher" ? "makeCustomer" : "makePublisher")}</button><button class="secondary-button" type="button" data-action="toggle-user" data-user-id="${safeText(account.id)}">${account.archived ? t("restore") : t("removeAccount")}</button>`}</div>
     </div>`).join("");
     const reportRows = state.reports.length ? state.reports.slice().reverse().map((report) => {
       const listing = products.find((item) => item.id === report.listingId);
@@ -816,20 +1122,28 @@
       </div>`;
     }).join("") : `<p class="empty-review">${t("noReports")}</p>`;
     ui.workflowContent.innerHTML = `<div class="admin-demo-notice">${t("adminDemoNote")} ${t("demoSecurity")}</div>
-      <div class="manager-section"><h3>${t("settings")}</h3><button class="secondary-button" type="button" data-action="admin-settings">${t("saveSettings")}</button></div>
+      <div class="manager-section"><h3>${t("settings")}</h3><button class="secondary-button" type="button" data-action="admin-settings">${t("saveSettings")}</button>
+        <h4>${t("portableProjectData")}</h4>
+        <button class="secondary-button" type="button" data-action="connect-project-data">${t(state.projectDataConnected ? "projectDataConnected" : "connectProjectData")}</button>
+        <button class="text-button" type="button" data-action="export-project-data">${t("exportProjectData")}</button>
+        <p class="demo-notice">${t("projectDataHelp")}</p>
+      </div>
       <div class="manager-section"><h3>${t("categories")}</h3><form data-form="category" class="category-form">
         <input name="nameVi" required placeholder="${t("categoryNameVi")}"><input name="nameEn" required placeholder="${t("categoryNameEn")}">
         <input name="keywords" placeholder="${t("categoryKeywords")}"><button class="primary-button" type="submit">${t("addCategory")}</button>
       </form>${categoryRows}</div>
       <div class="manager-section"><h3>${t("accounts")}</h3>${accountRows || `<p>${t("noListings")}</p>`}</div>
       <div class="manager-section"><div class="manage-section-heading"><h3>${t("listings")}</h3><button class="primary-button" type="button" data-action="new-listing">${t("createListing")}</button></div>${renderListingTable(ownListings, true)}</div>
+      ${renderCouponManager(user)}
       <div class="manager-section"><h3>${t("adminQueue")}</h3>${reportRows}</div>`;
   }
 
   function renderListingTable(listings, adminMode) {
     if (!listings.length) return `<p class="empty-review">${t("noListings")}</p>`;
     return listings.slice().reverse().map((product) => `<div class="manage-row">
-      <div><strong>${safeText(productText(product, "name"))}</strong><small>${safeText(categoryName(product.category))} · ${money(product.price)} · ${safeText(product.publisher.name)} · ${product.archived ? t("archived") : t("active")}</small></div>
+      <div><strong>${safeText(productText(product, "name"))}</strong><small>${safeText(categoryName(product.category))} · ${money(product.price)} · ${safeText(product.publisher.name)} · ${product.archived ? t("archived") : t("active")}</small>
+        ${(product.inquiries || []).length ? `<div class="inquiry-list"><strong>${t("inquiryInbox")}</strong>${product.inquiries.map((inquiry) => `<p><b>${safeText(inquiry.name)}</b>: ${safeText(inquiry.message)}</p>`).join("")}</div>` : ""}
+      </div>
       <div class="manage-actions"><button class="secondary-button" type="button" data-action="edit-listing" data-listing-id="${safeText(product.id)}">${t("editListing")}</button><button class="secondary-button" type="button" data-action="toggle-listing" data-listing-id="${safeText(product.id)}">${product.archived ? t("restore") : t("removeListing")}</button></div>
     </div>`).join("");
   }
@@ -868,8 +1182,7 @@
     const username = String(data.get("username") || "").trim();
     const displayName = String(data.get("displayName") || "").trim();
     const password = String(data.get("password") || "");
-    const role = String(data.get("role") || "customer");
-    if (!/^[a-zA-Z0-9_-]{3,24}$/.test(username) || !displayName || password.length < 6 || !["customer", "publisher"].includes(role)) {
+    if (!/^[a-zA-Z0-9_-]{3,24}$/.test(username) || !displayName || password.length < 6) {
       setFormMessage(form, t("fillRequired"));
       return;
     }
@@ -879,7 +1192,7 @@
     }
     const salt = randomSalt();
     const account = {
-      id: makeId("user"), username, displayName, role, passwordSalt: salt,
+      id: makeId("user"), username, displayName, role: "customer", passwordSalt: salt,
       passwordHash: await passwordDigest(password, saltToBytes(salt)),
       createdAt: new Date().toISOString(), archived: false
     };
@@ -944,11 +1257,10 @@
     const existing = products.find((item) => item.id === state.editingListingId);
     if (existing && !isAdmin() && existing.publisher.id !== currentUser().id) throw new Error(t("accessDenied"));
     const photos = state.pendingFiles || [];
-    if (photos.length + (existing && existing.photoRefs ? existing.photoRefs.length : 0) > 6 ||
+    if (photos.length + (existing && existing.photoRefs ? existing.photoRefs.length : 0) > 10 ||
         photos.some((file) => !file.type.startsWith("image/") || file.size > 8 * 1024 * 1024)) {
-      throw new Error(t("photoLimit"));
+      throw new Error(t("maxPhotos"));
     }
-    if (!existing && photos.length === 0) throw new Error(t("photoRequired"));
     const user = currentUser();
     const name = { vi: String(data.get("namevi") || "").trim(), en: String(data.get("nameen") || "").trim() };
     const description = { vi: String(data.get("descriptionvi") || "").trim(), en: String(data.get("descriptionen") || "").trim() };
@@ -958,7 +1270,7 @@
     const price = Number(data.get("price"));
     const comparePrice = Number(data.get("comparePrice"));
     if (!name.vi || !name.en || !description.vi || !description.en || !damageNotes.vi || !damageNotes.en ||
-        !state.categories.some((item) => item.id === category && !item.archived) ||
+        (category !== miscCategory.id && !state.categories.some((item) => item.id === category && !item.archived)) ||
         !Number.isSafeInteger(price) || price <= 0 || !Number.isSafeInteger(comparePrice) || comparePrice <= 0) {
       throw new Error(t("fillRequired"));
     }
@@ -980,13 +1292,11 @@
       name,
       description,
       condition: String(data.get("condition")),
+      quality: String(data.get("quality") || "temporary"),
       conditionText,
       damageNotes,
       price,
       comparePrice,
-      rating: existing ? existing.rating : 0,
-      reviews: existing ? existing.reviews : 0,
-      stock: 1,
       badge: "",
       color: existing ? existing.color : "slate",
       visual: existing ? existing.visual : (categoryVisuals[category] || "phone"),
@@ -1019,6 +1329,41 @@
     renderProducts();
     showToast(t("listingSaved"));
     if (warnings.length) window.alert(warnings.join("\n"));
+  }
+
+  function createCoupon(form) {
+    const user = currentUser();
+    if (!user || (user.role !== "admin" && user.role !== "publisher")) throw new Error(t("accessDenied"));
+    const data = new FormData(form);
+    const code = String(data.get("code") || "").trim().toUpperCase();
+    const percent = Number(data.get("percent"));
+    const limitType = String(data.get("limitType") || "");
+    const usageLimit = limitType === "limited" ? Number(data.get("usageLimit")) : null;
+    if (!/^[A-Z0-9][A-Z0-9_-]{2,23}$/.test(code)) throw new Error(t("couponCodeFormat"));
+    if (code === "NS10" || state.coupons.some((coupon) =>
+      coupon && typeof coupon.code === "string" && coupon.code.toUpperCase() === code
+    )) {
+      throw new Error(t("couponCodeTaken"));
+    }
+    if (!Number.isSafeInteger(percent) || percent < 1 || percent > 100) throw new Error(t("couponPercentInvalid"));
+    if (!["limited", "unlimited"].includes(limitType)) throw new Error(t("fillRequired"));
+    if (limitType === "limited" && (!Number.isSafeInteger(usageLimit) || usageLimit < 1)) {
+      throw new Error(t("couponLimitInvalid"));
+    }
+    state.coupons.push({
+      id: makeId("coupon"),
+      code,
+      percent,
+      createdBy: user.id,
+      publisherId: user.role === "admin" ? null : user.id,
+      usageLimit,
+      usedCount: 0,
+      active: true,
+      createdAt: new Date().toISOString()
+    });
+    saveState("coupons", state.coupons);
+    renderManagement();
+    showToast(t("couponCreated"));
   }
 
   function submitReport(form) {
@@ -1086,6 +1431,33 @@
     showToast(t("reviewSaved"));
   }
 
+  function submitPublisherInquiry(form) {
+    const listing = products.find((item) => item.id === form.dataset.listingId);
+    const data = new FormData(form);
+    const name = String(data.get("name") || "").trim();
+    const message = String(data.get("message") || "").trim();
+    if (!listing || !name || !message) throw new Error(t("fillRequired"));
+    listing.inquiries = listing.inquiries || [];
+    listing.inquiries.push({
+      id: makeId("inquiry"),
+      senderId: currentUser() ? currentUser().id : null,
+      name, message, createdAt: new Date().toISOString()
+    });
+    saveState("listings", products);
+    renderProductDetail(listing.id);
+    showToast(t("inquirySent"));
+  }
+
+  function requestPublisherVerification() {
+    const user = currentUser();
+    if (!user || user.role !== "customer") return showToast(t("accessDenied"));
+    user.publisherRequest = true;
+    saveState("users", state.users);
+    ui.workflowDialog.close();
+    showAccount();
+    showToast(t("publisherVerifyPending"));
+  }
+
   function addCategory(form) {
     if (!isAdmin()) throw new Error(t("accessDenied"));
     const data = new FormData(form);
@@ -1094,7 +1466,7 @@
     const keywords = String(data.get("keywords") || "").trim();
     const id = slugify(nameEn);
     if (!nameVi || !nameEn) throw new Error(t("fillRequired"));
-    if (state.categories.some((item) => item.id === id)) throw new Error(t("categoryExists"));
+    if (id === miscCategory.id || state.categories.some((item) => item.id === id)) throw new Error(t("categoryExists"));
     state.categories.push({ id, name: { vi: nameVi, en: nameEn }, keywords, archived: false });
     saveState("categories", state.categories);
     renderManagement();
@@ -1139,6 +1511,7 @@
       return openListingEditor(target.dataset.listingId);
     }
     if (action === "admin-settings") return openAdminSettings();
+    if (action === "request-publisher") return requestPublisherVerification();
     if (action === "connect-image-folder") {
       try {
         const result = await window.NotStolenImages.selectProjectFolder();
@@ -1150,6 +1523,27 @@
         console.error("Could not connect the project image folder.", error);
         window.alert(error.message);
       }
+      return;
+    }
+    if (action === "connect-project-data") {
+      if (!isAdmin()) return showToast(t("accessDenied"));
+      const result = await window.NotStolenImages.selectProjectDataFolder();
+      if (!result.supported) {
+        downloadPortableProjectData();
+        showToast(t("exportProjectData"));
+        return;
+      }
+      state.projectDataConnected = result.saved;
+      state.imageFolderConnected = result.saved;
+      await writePortableProjectData();
+      renderManagement();
+      showToast(t(hasBrowserOnlyPhotos() ? "projectDataPhotoWarning" : "projectDataSaved"));
+      return;
+    }
+    if (action === "export-project-data") {
+      if (!isAdmin()) return showToast(t("accessDenied"));
+      downloadPortableProjectData();
+      showToast(t(hasBrowserOnlyPhotos() ? "projectDataPhotoWarning" : "exportProjectData"));
       return;
     }
     if (action === "toggle-listing") {
@@ -1181,6 +1575,19 @@
       const account = state.users.find((item) => item.id === target.dataset.userId);
       if (!account || account.role === "admin" || account.archived) return;
       account.role = action === "promote-user" ? "publisher" : "customer";
+      account.publisherVerified = action === "promote-user";
+      account.publisherRequest = false;
+      saveState("users", state.users);
+      renderManagement();
+      return;
+    }
+    if (action === "approve-publisher") {
+      if (!isAdmin()) return showToast(t("accessDenied"));
+      const account = state.users.find((item) => item.id === target.dataset.userId);
+      if (!account || !account.publisherRequest || account.archived || account.role !== "customer") return;
+      account.role = "publisher";
+      account.publisherVerified = true;
+      account.publisherRequest = false;
       saveState("users", state.users);
       renderManagement();
       return;
@@ -1193,6 +1600,18 @@
       saveState("categories", state.categories);
       renderManagement();
       renderCategories();
+      return;
+    }
+    if (action === "toggle-coupon") {
+      const coupon = state.coupons.find((item) => item.id === target.dataset.couponId);
+      const user = currentUser();
+      if (!coupon) return showToast(t("operationFailed"));
+      if (!isAdmin() && (!user || user.role !== "publisher" || coupon.createdBy !== user.id)) {
+        return showToast(t("accessDenied"));
+      }
+      coupon.active = !coupon.active;
+      saveState("coupons", state.coupons);
+      renderManagement();
       return;
     }
     if (action === "save-report-status") {
@@ -1219,11 +1638,14 @@
         case "sign-in": await authenticateAccount(form); break;
         case "register": await createAccount(form); break;
         case "listing": await saveListing(form); break;
+        case "coupon": createCoupon(form); break;
         case "report": submitReport(form); break;
         case "comment": submitComment(form); break;
         case "publisher-review": submitPublisherReview(form); break;
+        case "publisher-contact": submitPublisherInquiry(form); break;
         case "category": addCategory(form); break;
         case "admin-settings": await changeAdminSettings(form); break;
+        case "order": confirmCheckout(form); break;
         default: throw new Error("Unsupported form action.");
       }
     } catch (error) {
@@ -1234,11 +1656,11 @@
 
   function productGallery(product) {
     const images = (product.photoRefs || []).map((reference) => ({
-      url: state.imageUrls[reference.id], name: reference.name
-    })).filter((item) => item.url);
+      id: reference.id, url: state.imageUrls[reference.id], name: reference.name
+    })).filter((item) => item.url && !state.failedImageIds.has(item.id));
     if (!images.length) return renderArt(product, true);
     return `<div class="detail-gallery">${images.map((image) =>
-      `<img class="listing-photo listing-photo-large" src="${image.url}" alt="${safeText(productText(product, "name"))} — ${safeText(image.name)}">`
+      `<img class="listing-photo listing-photo-large" data-listing-photo="${safeText(image.id)}" src="${image.url}" alt="${safeText(productText(product, "name"))} — ${safeText(image.name)}">`
     ).join("")}</div>`;
   }
 
@@ -1267,222 +1689,480 @@
   }
 
   function openProduct(id) {
+    const hash = `#listing/${encodeURIComponent(id)}`;
+    if (window.location.hash === hash) {
+      renderProductDetail(id);
+      return;
+    }
+    window.location.hash = hash;
+  }
+
+  function renderProductDetail(id) {
     const product = products.find((item) => item.id === id);
     if (!product || product.archived || state.users.some((user) => user.id === product.publisher.id && user.archived)) return;
     state.selectedProduct = id;
-    const publisher = product.publisher || { id: "unknown", name: product.seller && product.seller.vi ? product.seller.vi : "Publisher", rating: product.rating || 0, reviews: product.reviews || 0 };
+    const publisher = product.publisher || { id: "unknown", name: product.seller && product.seller.vi ? product.seller.vi : "Publisher", rating: 0, reviews: 0 };
     const reputation = publisherInfo(product);
     ui.detailContent.innerHTML = `<div class="detail-layout">
-      <div class="detail-visual" style="--product-bg:${visualBackground[product.color] || "#e3e7df"}">${productGallery(product)}<span class="condition-tag">${t(`condShort${product.condition}`)}</span></div>
+      <div class="detail-visual" style="--product-bg:${visualBackground[product.color] || "#e3e7df"}">${productGallery(product)}<span class="condition-tag">${t(`grade${product.condition[0].toUpperCase()}${product.condition.slice(1)}`)}</span></div>
       <div class="detail-copy">
-        <span class="section-kicker">${safeText(categoryName(product.category))} · ${t("condShort" + product.condition)}</span>
+        <span class="section-kicker">${safeText(categoryName(product.category))} · ${t(`grade${product.condition[0].toUpperCase()}${product.condition.slice(1)}`)}</span>
         <h2 id="detailTitle">${safeText(productText(product, "name"))}</h2>
         <p>${safeText(productText(product, "description"))}</p>
-        <div class="detail-condition"><strong>${t("detailCondition")}</strong><span>${safeText(productText(product, "conditionText"))}</span><strong>${t("damageLocation")}</strong><span>${safeText(productText(product, "damageNotes") || t("damageNotListed"))}</span></div>
+        <div class="detail-condition"><strong>${t("conditionField")}</strong><span>${t(`grade${product.condition[0].toUpperCase()}${product.condition.slice(1)}`)}</span><strong>${t("detailCondition")}</strong><span>${safeText(productText(product, "conditionText"))}</span><strong>${t("damageLocation")}</strong><span>${safeText(productText(product, "damageNotes") || t("damageNotListed"))}</span></div>
         <div class="detail-trust"><span>${t("publisherLabel")}: ${safeText(publisher.name || publisher.username)}</span><span>${t("publisherReputation")}: ★ ${reputation.rating} (${reputation.count} ${t("publisherReviews")})</span><span>${t("detailWarranty")}: ${safeText(product.warranty && (product.warranty[state.locale] || product.warranty.vi) || "")}</span></div>
         <div class="detail-price"><strong>${money(product.price)}</strong><del>${money(product.comparePrice)}</del></div>
         ${comparisonBlock(product)}
         <div class="detail-reviews"><strong>${t("comments")}</strong>${renderComments(product)}</div>
         <div class="detail-reviews"><strong>${t("publisherReviews")} · ★ ${reputation.rating}</strong>${renderPublisherReviews(product)}</div>
-        <div class="detail-actions"><button class="primary-button" type="button" data-add="${product.id}"><span>${t("add")}</span><span aria-hidden="true">+</span></button>${isCustomer() ? `<button class="secondary-button" type="button" data-report="${product.id}">${t("reportListing")}</button>` : ""}</div>
+        <div class="detail-reviews"><strong>${t("contactPublisher")}: ${safeText(publisher.name)}</strong>
+          <form data-form="publisher-contact" data-listing-id="${safeText(product.id)}" class="inline-form">
+            <label>${t("inquiryName")}<input name="name" required maxlength="80" value="${safeText(currentUser() ? currentUser().displayName : "")}"></label>
+            <label>${t("inquiryMessage")}<textarea name="message" required maxlength="600"></textarea></label>
+            <button class="secondary-button" type="submit">${t("sendInquiry")}</button>
+          </form><p class="demo-notice">${t("publisherContactNote")}</p>
+        </div>
+        ${canManageListing(product) ? `<div class="photo-upload-control"><label class="secondary-button">${t("addPhotos")}<input type="file" accept="image/*" multiple data-listing-photos="${safeText(product.id)}" hidden></label><small>${t("maxPhotos")}</small></div>` : ""}
+        <div class="detail-actions"><button class="primary-button" type="button" data-buy-now="${product.id}">${t("buyNow")}</button><button class="secondary-button" type="button" data-add="${product.id}">${t("add")}</button>${isCustomer() ? `<button class="secondary-button" type="button" data-report="${product.id}">${t("reportListing")}</button>` : ""}</div>
       </div>
     </div>`;
-    if (!ui.detailDialog.open) ui.detailDialog.showModal();
+    document.getElementById("homePage").hidden = true;
+    ui.checkoutDialog.hidden = true;
+    ui.detailDialog.hidden = false;
     loadVisibleImages([product]);
   }
 
-  function beginCheckout() {
-    if (!cartQuantity()) return;
-    const quantity = cartQuantity();
-    const total = money(cartTotal());
-    ui.cartDialog.close();
-    ui.checkoutContent.innerHTML = `<div class="checkout-icon">✓</div>
-      <span class="section-kicker">${t("demoLabel")}</span>
-      <h2 id="checkoutTitle">${t("checkoutTitle")}</h2>
-      <p>${t("checkoutIntro")}<br><strong>${quantity} ${t("cartCountLabel")} · ${total}</strong></p>
-      <p class="demo-disclaimer">${t("demoDisclaimer")}</p>
-      <button class="primary-button" id="confirmDemo" type="button">${t("confirmDemo")}</button>`;
-    ui.checkoutDialog.showModal();
+  function canManageListing(product) {
+    const user = currentUser();
+    return Boolean(user && (user.role === "admin" || (user.role === "publisher" && product.publisher.id === user.id)));
   }
 
-  function confirmCheckout() {
-    state.cart = {};
-    persistCart();
-    renderCart();
-    ui.checkoutContent.innerHTML = `<div class="checkout-icon">✓</div>
-      <span class="section-kicker">${t("demoLabel")}</span>
-      <h2 id="checkoutTitle">${t("demoOrderTitle")}</h2>
-      <p>${t("demoOrderText")}</p>
-      <button class="primary-button" id="continueShopping" type="button">${t("continueShopping")}</button>`;
+  async function saveListingPhotos(listingId, files) {
+    const product = products.find((item) => item.id === listingId);
+    if (!product || !canManageListing(product)) throw new Error(t("accessDenied"));
+    const photos = Array.from(files || []);
+    if (!photos.length) return;
+    if ((product.photoRefs || []).length + photos.length > 10 ||
+        photos.some((file) => !file.type.startsWith("image/") || file.size > 8 * 1024 * 1024)) {
+      throw new Error(t("maxPhotos"));
+    }
+    const slug = `${slugify(productText(product, "name"))}-${slugify(product.id).slice(-12)}`;
+    for (let index = 0; index < photos.length; index += 1) {
+      const saved = await window.NotStolenImages.saveImage(photos[index], slug, index);
+      product.photoRefs = product.photoRefs || [];
+      product.photoRefs.push(saved);
+      const url = await window.NotStolenImages.getImageUrl(saved.id);
+      if (url) state.imageUrls[saved.id] = url;
+      if (saved.warning) showToast(saved.warning);
+    }
+    saveState("listings", products);
+    renderProducts();
+    renderProductDetail(listingId);
   }
 
-  function resetFilters() {
-    state.category = "all";
-    state.favoritesOnly = false;
-    ui.search.value = "";
-    ui.price.value = "50000000";
-    ui.condition.value = "all";
-    ui.sort.value = "featured";
+  function beginCheckout(listingId) {
+    if (currentUser() && !isCustomer()) {
+      showToast(t("accessDenied"));
+      return;
+    }
+    const itemIds = listingId ? [listingId] : Object.keys(state.cart);
+    state.checkoutItems = itemIds.filter((id) => products.some((item) => item.id === id && !item.archived));
+    if (!state.checkoutItems.length) return;
+    state.checkoutFromCart = !listingId;
+    state.checkoutCompletedOrder = null;
+    if (window.location.hash === "#checkout") renderRoute();
+    else window.location.hash = "#checkout";
+  }
+
+  function findCoupon(code) {
+    const normalized = String(code || "").trim().toUpperCase();
+    if (!normalized) return null;
+    const storedCoupon = state.coupons.find((coupon) =>
+      coupon && typeof coupon.code === "string" && coupon.code.toUpperCase() === normalized
+    );
+    if (storedCoupon) return storedCoupon;
+    if (normalized === "NS10") {
+      return {
+        id: "builtin-ns10", code: "NS10", percent: 10, publisherId: null,
+        usageLimit: null, usedCount: 0, active: true, builtIn: true
+      };
+    }
+    return null;
+  }
+
+  function couponIsAvailable(coupon) {
+    if (!coupon || coupon.active !== true || !Number.isSafeInteger(coupon.percent) ||
+        coupon.percent < 1 || coupon.percent > 100) return false;
+    const usedCount = Number.isSafeInteger(coupon.usedCount) && coupon.usedCount >= 0
+      ? coupon.usedCount
+      : coupon.usedCount === undefined ? 0 : null;
+    if (usedCount === null) return false;
+    if (coupon.usageLimit !== null && coupon.usageLimit !== undefined &&
+        (!Number.isSafeInteger(coupon.usageLimit) || coupon.usageLimit < 1 || usedCount >= coupon.usageLimit)) return false;
+    if (coupon.builtIn) return true;
+    const creator = state.users.find((user) => user.id === coupon.createdBy && !user.archived);
+    if (!creator) return false;
+    if (creator.role === "admin") return coupon.publisherId === null;
+    return creator.role === "publisher" && coupon.publisherId === creator.id;
+  }
+
+  function couponAppliesToProduct(coupon, product) {
+    return coupon.builtIn || coupon.publisherId === null ||
+      Boolean(product.publisher && product.publisher.id === coupon.publisherId);
+  }
+
+  function checkoutTotals(voucher) {
+    const requestedCoupon = findCoupon(voucher);
+    const coupon = couponIsAvailable(requestedCoupon) ? requestedCoupon : null;
+    let eligibleItemCount = 0;
+    const items = state.checkoutItems.map((id) => {
+      const product = products.find((item) => item.id === id);
+      if (!product) return null;
+      const eligible = Boolean(coupon && couponAppliesToProduct(coupon, product));
+      if (eligible) eligibleItemCount += 1;
+      const discount = eligible ? Math.round(product.price * coupon.percent / 100) : 0;
+      const taxablePrice = product.price - discount;
+      const tax = Math.round(taxablePrice * 0.08);
+      const insurance = Math.round(taxablePrice * 0.01);
+      return {
+        product,
+        originalPrice: product.price,
+        discount,
+        shipping: 0,
+        tax,
+        insurance,
+        total: taxablePrice + tax + insurance
+      };
+    }).filter(Boolean);
+    return {
+      items,
+      subtotal: items.reduce((sum, item) => sum + item.originalPrice, 0),
+      discount: items.reduce((sum, item) => sum + item.discount, 0),
+      tax: items.reduce((sum, item) => sum + item.tax, 0),
+      insurance: items.reduce((sum, item) => sum + item.insurance, 0),
+      shipping: 0,
+      total: items.reduce((sum, item) => sum + item.total, 0),
+      coupon,
+      eligibleItemCount
+    };
+  }
+
+  function renderCheckoutSummary(voucher) {
+    const totals = checkoutTotals(voucher);
+    const itemRows = totals.items.map((item) =>
+      `<div class="summary-row"><span>${safeText(productText(item.product, "name"))}</span><span>${money(item.originalPrice)}</span></div>`
+    ).join("");
+    const summary = document.getElementById("checkoutSummary");
+    if (!summary) return;
+    summary.innerHTML = `${itemRows}
+      <div class="summary-row"><span>${t("originalPrice")}</span><span>${money(totals.subtotal)}</span></div>
+      <div class="summary-row"><span>${t("couponDiscount")}</span><span>−${money(totals.discount)}</span></div>
+      <div class="summary-row"><span>${t("shippingFee")}</span><span>${totals.shipping ? money(totals.shipping) : t("free")}</span></div>
+      <div class="summary-row"><span>${t("tax")}</span><span>${money(totals.tax)}</span></div>
+      <div class="summary-row"><span>${t("insurance")}</span><span>${money(totals.insurance)}</span></div>
+      <div class="summary-row total"><strong>${t("orderTotal")}</strong><strong>${money(totals.total)}</strong></div>`;
+  }
+
+  function renderCheckout() {
+    if (state.checkoutCompletedOrder) {
+      const order = state.checkoutCompletedOrder;
+      ui.checkoutContent.innerHTML = `<section class="checkout-complete">
+        <span class="section-kicker">${t("orderNumber")}: ${safeText(order.id)}</span>
+        <h1>${t("demoOrderTitle")}</h1>
+        <p>${t("demoOrderText")}</p>
+        <p>${t("orderDate")}: ${new Date(order.createdAt).toLocaleDateString(state.locale === "vi" ? "vi-VN" : "en-US")}</p>
+        <strong>${t("orderTotal")}: ${money(order.total)}</strong>
+        <button class="primary-button" type="button" data-continue-shopping>${t("continueShopping")}</button>
+      </section>`;
+      return;
+    }
+    const user = currentUser();
+    const orderItems = state.checkoutItems.map((id) => products.find((item) => item.id === id)).filter(Boolean);
+    if (!orderItems.length) return;
+    ui.checkoutContent.innerHTML = `<section class="checkout-panel">
+      <span class="section-kicker">${t("checkoutTitle")}</span>
+      <h1>${t("checkoutTitle")}</h1>
+      <p>${t("checkoutIntro")}</p>
+      <form data-form="order" class="stack-form checkout-form">
+        <label>${t("orderBuyer")}<input name="buyer" required maxlength="80" value="${safeText(user ? user.displayName : "")}"></label>
+        <label>${t("orderRecipient")}<input name="recipient" required maxlength="80"></label>
+        <label>${t("orderPhone")}<input name="phone" type="tel" required maxlength="24"></label>
+        <label>${t("deliveryAddress")}<textarea name="address" required maxlength="300"></textarea></label>
+        <label>${t("voucher")}<input name="voucher" maxlength="24" autocomplete="off"></label>
+        <p class="demo-notice">${t("voucherHint")}</p>
+        <div class="cart-summary" id="checkoutSummary"></div>
+        <p class="demo-notice">${t("orderDemoNote")}</p>
+        <p class="form-message" data-form-message></p>
+        <button class="primary-button" type="submit">${t("placeOrder")}</button>
+      </form>
+    </section>`;
+    renderCheckoutSummary("");
+  }
+
+  function confirmCheckout(form) {
+    if (!state.checkoutItems.length) throw new Error(t("operationFailed"));
+    if (currentUser() && !isCustomer()) throw new Error(t("accessDenied"));
+    const data = new FormData(form);
+    const buyer = String(data.get("buyer") || "").trim();
+    const recipient = String(data.get("recipient") || "").trim();
+    const phone = String(data.get("phone") || "").trim();
+    const address = String(data.get("address") || "").trim();
+    const voucher = String(data.get("voucher") || "").trim();
+    if (!buyer || !recipient || !phone || !address) throw new Error(t("fillRequired"));
+    const requestedCoupon = voucher ? findCoupon(voucher) : null;
+    if (voucher && !couponIsAvailable(requestedCoupon)) throw new Error(t("invalidCoupon"));
+    const totals = checkoutTotals(voucher);
+    if (!totals.items.length) throw new Error(t("operationFailed"));
+    if (voucher && !totals.eligibleItemCount) throw new Error(t("couponNotApplicable"));
+    const createdAt = new Date().toISOString();
+    const order = {
+      id: `NS-${Date.now().toString(36).toUpperCase()}`,
+      buyerId: currentUser() ? currentUser().id : null,
+      buyer,
+      recipient,
+      phone,
+      address,
+      couponCode: totals.coupon ? totals.coupon.code : "",
+      createdAt,
+      total: totals.total,
+      items: totals.items.map((item) => ({
+        name: productText(item.product, "name"),
+        originalPrice: item.originalPrice,
+        discount: item.discount,
+        shipping: item.shipping,
+        tax: item.tax,
+        insurance: item.insurance,
+        total: item.total
+      }))
+    };
+    if (totals.coupon && !totals.coupon.builtIn) {
+      totals.coupon.usedCount = (Number(totals.coupon.usedCount) || 0) + 1;
+      saveState("coupons", state.coupons);
+    }
+    state.orders.push(order);
+    saveState("orders", state.orders);
+    if (state.checkoutFromCart) {
+      state.checkoutItems.forEach((id) => { delete state.cart[id]; });
+      persistCart();
+      renderCart();
+    }
+    state.checkoutCompletedOrder = order;
+    renderCheckout();
+  }
+
+  function returnToCatalog() {
+    state.checkoutItems = [];
+    state.checkoutFromCart = false;
+    state.checkoutCompletedOrder = null;
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    renderRoute();
+  }
+
+  function updateFavorite(id) {
+    if (state.favorites.includes(id)) {
+      state.favorites = state.favorites.filter((favorite) => favorite !== id);
+      showToast(t("favoriteRemoved"));
+    } else {
+      state.favorites.push(id);
+      showToast(t("favoriteAdded"));
+    }
+    save("notstolen-favorites", state.favorites);
     renderProducts();
   }
 
-  document.addEventListener("click", (event) => {
-    const target = event.target.closest("button, [data-open-product], [data-sign-in-required]");
+  document.addEventListener("input", (event) => {
+    if (event.target === ui.search) renderProducts();
+    if (event.target && event.target.name === "voucher") renderCheckoutSummary(event.target.value);
+  });
+  [ui.price, ui.condition, ui.sort].forEach((control) => {
+    control.addEventListener("change", renderProducts);
+  });
+  document.getElementById("resetFilters").addEventListener("click", () => {
+    ui.search.value = "";
+    ui.price.selectedIndex = 0;
+    ui.condition.value = "all";
+    ui.sort.value = "featured";
+    state.category = "all";
+    state.favoritesOnly = false;
+    renderProducts();
+  });
+  document.getElementById("emptyReset").addEventListener("click", () => {
+    document.getElementById("resetFilters").click();
+  });
+  document.getElementById("languageToggle").addEventListener("click", () => {
+    state.locale = state.locale === "vi" ? "en" : "vi";
+    save("notstolen-locale", state.locale);
+    applyPreferences();
+    renderProducts();
+    renderCart();
+    renderRoute();
+  });
+  document.getElementById("themeToggle").addEventListener("click", () => {
+    state.theme = state.theme === "light" ? "dark" : "light";
+    save("notstolen-theme", state.theme);
+    applyPreferences();
+  });
+  ui.favoritesFilter.addEventListener("click", () => {
+    state.favoritesOnly = !state.favoritesOnly;
+    renderProducts();
+  });
+  ui.accountButton.addEventListener("click", showAccount);
+  ui.manageButton.addEventListener("click", openManagement);
+  document.getElementById("openCart").addEventListener("click", () => {
+    renderCart();
+    if (!ui.cartDialog.open) ui.cartDialog.showModal();
+  });
+  ui.checkoutButton.addEventListener("click", () => {
+    if (ui.cartDialog.open) ui.cartDialog.close();
+    beginCheckout();
+  });
+  ui.productGrid.addEventListener("click", (event) => {
+    const target = event.target.closest("[data-add], [data-buy-now], [data-favorite], [data-open-product]");
     if (!target) return;
-    if (target.matches("[data-category]")) {
-      state.category = target.dataset.category;
-      state.favoritesOnly = false;
-      renderProducts();
-    } else if (target.matches("[data-add]")) {
-      addToCart(target.dataset.add);
-    } else if (target.matches("[data-open-product]")) {
-      openProduct(target.dataset.openProduct);
-    } else if (target.matches("[data-favorite]")) {
-      const id = target.dataset.favorite;
-      state.favorites = state.favorites.includes(id)
-        ? state.favorites.filter((favorite) => favorite !== id)
-        : [...state.favorites, id];
-      save("notstolen-favorites", state.favorites);
-      renderProducts();
-      showToast(state.favorites.includes(id) ? t("favoriteAdded") : t("favoriteRemoved"));
-    } else if (target.matches("[data-sign-in-required]")) {
+    if (target.dataset.add) addToCart(target.dataset.add);
+    else if (target.dataset.buyNow) beginCheckout(target.dataset.buyNow);
+    else if (target.dataset.favorite) updateFavorite(target.dataset.favorite);
+    else if (target.dataset.openProduct) openProduct(target.dataset.openProduct);
+  });
+  ui.cartItems.addEventListener("click", (event) => {
+    const target = event.target.closest("[data-remove]");
+    if (!target) return;
+    delete state.cart[target.dataset.remove];
+    persistCart();
+    renderCart();
+    applyPreferences();
+    showToast(t("itemRemoved"));
+  });
+  ui.categoryList.addEventListener("click", (event) => {
+    const target = event.target.closest("[data-category]");
+    if (!target) return;
+    state.category = target.dataset.category;
+    renderProducts();
+  });
+  ui.categoryList.addEventListener("scroll", updateCategoryScrollButton);
+  ui.categoryScrollNext.addEventListener("click", () => {
+    const direction = ui.categoryScrollNext.dataset.direction === "previous" ? -1 : 1;
+    ui.categoryList.scrollBy({
+      left: direction * Math.max(100, Math.round(ui.categoryList.clientWidth * 0.8)),
+      behavior: "smooth"
+    });
+  });
+  window.addEventListener("resize", updateCategoryScrollButton);
+  ui.workflowContent.addEventListener("click", (event) => {
+    const target = event.target.closest("[data-action], [data-sign-in-required]");
+    if (!target) return;
+    if (target.dataset.signInRequired) {
       openSignIn();
-    } else if (target.matches("[data-report]")) {
-      showReportForm(target.dataset.report);
-    } else if (target.matches("[data-action]")) {
-      performAction(target).catch((error) => {
-        console.error("NotStolen action failed.", error);
-        showToast(error.message || t("operationFailed"));
-      });
-    } else if (target.matches("[data-close-dialog]")) {
-      target.closest("dialog").close();
-    } else if (target.matches("[data-quantity]")) {
-      const id = target.dataset.id;
-      const product = products.find((item) => item.id === id);
-      if (!product) return;
-      const next = (state.cart[id] || 0) + Number(target.dataset.quantity);
-      if (next <= 0) delete state.cart[id];
-      else state.cart[id] = Math.min(product.stock, next);
-      persistCart();
-      renderCart();
-      applyPreferences();
-    } else if (target.matches("[data-remove]")) {
-      delete state.cart[target.dataset.remove];
-      persistCart();
-      renderCart();
-      applyPreferences();
-      showToast(t("itemRemoved"));
-    } else if (target.id === "accountButton") {
-      showAccount();
-    } else if (target.id === "manageButton") {
-      openManagement();
-    } else if (target.id === "openCart") {
-      renderCart();
-      ui.cartDialog.showModal();
-    } else if (target.id === "favoritesFilter") {
-      state.favoritesOnly = !state.favoritesOnly;
-      renderProducts();
-    } else if (target.id === "resetFilters" || target.id === "emptyReset") {
-      resetFilters();
-    } else if (target.id === "startCheckout") {
-      beginCheckout();
-    } else if (target.id === "confirmDemo") {
-      confirmCheckout();
-    } else if (target.id === "continueShopping") {
-      ui.checkoutDialog.close();
-      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
-    } else if (target.id === "languageToggle") {
-      state.locale = state.locale === "vi" ? "en" : "vi";
-      save("notstolen-locale", state.locale);
-      applyPreferences();
-      renderProducts();
-      renderCart();
-      if (state.selectedProduct && ui.detailDialog.open) openProduct(state.selectedProduct);
-    } else if (target.id === "themeToggle") {
-      state.theme = state.theme === "light" ? "dark" : "light";
-      save("notstolen-theme", state.theme);
-      applyPreferences();
+      return;
     }
+    performAction(target).catch((error) => {
+      console.error("NotStolen action failed.", error);
+      showToast(error.message || t("operationFailed"));
+    });
   });
-
-  document.addEventListener("submit", (event) => {
-    handleFormSubmit(event);
+  document.addEventListener("click", (event) => {
+    const closeButton = event.target.closest("[data-close-dialog]");
+    if (closeButton) {
+      const dialog = closeButton.closest("dialog");
+      if (dialog && dialog.open) dialog.close();
+      return;
+    }
+    const signInButton = event.target.closest("[data-sign-in-required]");
+    if (signInButton) {
+      openSignIn();
+      return;
+    }
+    if (event.target.closest("[data-back-catalog]")) {
+      returnToCatalog();
+      return;
+    }
+    if (event.target.closest("[data-continue-shopping]")) {
+      returnToCatalog();
+      return;
+    }
+    const reportButton = event.target.closest("[data-report]");
+    if (reportButton) {
+      showReportForm(reportButton.dataset.report);
+      return;
+    }
+    const buyButton = event.target.closest("[data-buy-now]");
+    if (buyButton && !ui.productGrid.contains(buyButton)) {
+      beginCheckout(buyButton.dataset.buyNow);
+      return;
+    }
+    const addButton = event.target.closest("[data-add]");
+    if (addButton && !ui.productGrid.contains(addButton)) addToCart(addButton.dataset.add);
   });
-
-  document.addEventListener("keydown", (event) => {
+  ui.detailContent.addEventListener("change", (event) => {
+    const input = event.target.closest("[data-listing-photos]");
+    if (!input) return;
+    saveListingPhotos(input.dataset.listingPhotos, input.files).catch((error) => {
+      console.error("Could not save listing photos.", error);
+      showToast(error.message || t("operationFailed"));
+    });
+  });
+  document.addEventListener("submit", handleFormSubmit);
+  ui.workflowContent.addEventListener("change", (event) => {
+    if (!event.target.matches('select[name="limitType"]')) return;
+    const form = event.target.closest('form[data-form="coupon"]');
+    const limitField = form && form.querySelector("[data-coupon-limit]");
+    const limitInput = limitField && limitField.querySelector('input[name="usageLimit"]');
+    if (!limitField || !limitInput) return;
+    const limited = event.target.value === "limited";
+    limitField.hidden = !limited;
+    limitInput.required = limited;
+    if (!limited) limitInput.value = "";
+  });
+  ui.checkoutContent.addEventListener("input", (event) => {
+    if (event.target.name === "voucher") renderCheckoutSummary(event.target.value);
+  });
+  window.addEventListener("hashchange", renderRoute);
+  function updateBackToTop() {
+    ui.backToTop.hidden = window.scrollY < 400;
+  }
+  ui.backToTop.addEventListener("click", () => {
+    document.querySelector("main").focus({ preventScroll: true });
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+    });
+  });
+  window.addEventListener("scroll", updateBackToTop, { passive: true });
+  window.addEventListener("keydown", (event) => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
       event.preventDefault();
       ui.search.focus();
     }
   });
-
-  ui.search.addEventListener("input", renderProducts);
-  ui.price.addEventListener("change", renderProducts);
-  ui.condition.addEventListener("change", renderProducts);
-  ui.sort.addEventListener("change", renderProducts);
-  ui.detailDialog.addEventListener("click", (event) => {
-    if (event.target === ui.detailDialog) ui.detailDialog.close();
-  });
-  ui.cartDialog.addEventListener("click", (event) => {
-    if (event.target === ui.cartDialog) ui.cartDialog.close();
-  });
-  ui.checkoutDialog.addEventListener("click", (event) => {
-    if (event.target === ui.checkoutDialog) ui.checkoutDialog.close();
-  });
+  document.addEventListener("error", (event) => {
+    const image = event.target;
+    if (!(image instanceof HTMLImageElement) || !image.dataset.listingPhoto) return;
+    const id = image.dataset.listingPhoto;
+    state.failedImageIds.add(id);
+    console.error(`Could not display listing image ${id}.`);
+    showToast(t("photoLoadError"));
+    if (state.selectedProduct && !ui.detailDialog.hidden) renderProductDetail(state.selectedProduct);
+    else renderProducts();
+  }, true);
 
   async function initialize() {
-    try {
-      await ensureAdminAccount();
-    } catch (error) {
-      console.error("Could not initialize the demo administrator account.", error);
-      showToast(error.message);
-    }
-    if (!currentUser() && state.currentUserId) {
-      state.currentUserId = null;
-      save("notstolen-session", null);
-    }
-    const normalizeCart = (cart) => Object.entries(cart || {}).reduce((normalized, [id, quantity]) => {
-      const listing = products.find((item) => item.id === id && !item.archived);
-      if (listing && Number(quantity) > 0) normalized[id] = Math.min(listing.stock, Number(quantity));
-      return normalized;
-    }, {});
-    products.forEach((product, index) => {
-      product.stock = 1;
-      product.comments = product.comments || [];
-      product.photoRefs = product.photoRefs || [];
-      if (!product.publisher) {
-        product.publisher = {
-          id: `sample-${slugify(product.seller && product.seller.vi ? product.seller.vi : "publisher")}-${index}`,
-          name: product.seller && product.seller.vi ? product.seller.vi : "Publisher",
-          rating: product.rating || 0,
-          reviews: product.reviews || 0
-        };
-      }
-      if (!product.damageNotes) product.damageNotes = { vi: "", en: "" };
-    });
-    state.guestCart = normalizeCart(state.guestCart);
-    state.userCarts = Object.keys(state.userCarts).reduce((carts, userId) => {
-      carts[userId] = normalizeCart(state.userCarts[userId]);
-      return carts;
-    }, {});
-    if (isCustomer()) state.cart = state.userCarts[currentUser().id] || {};
-    else state.cart = state.guestCart;
+    await ensureAdminAccount();
     try {
       state.imageFolderConnected = await window.NotStolenImages.hasProjectFolder();
+      state.projectDataConnected = await window.NotStolenImages.hasProjectDataFolder();
     } catch (error) {
-      console.error("Could not check the saved project-folder permission.", error);
-      showToast(error.message);
+      console.error("Could not restore project folder connections.", error);
     }
-    save("notstolen-locale", state.locale);
-    save("notstolen-theme", state.theme);
-    save("notstolen-favorites", state.favorites);
-    save("notstolen-cart", state.guestCart);
-    saveState("userCarts", state.userCarts);
-    saveState("listings", products);
+    if (listingPhotosMigrated && state.projectDataConnected) queueProjectDataSave();
     applyPreferences();
     renderProducts();
     renderCart();
+    renderRoute();
+    updateBackToTop();
   }
 
-  initialize();
+  initialize().catch((error) => {
+    console.error("NotStolen could not initialize.", error);
+    showToast(error.message || t("operationFailed"));
+  });
 })();

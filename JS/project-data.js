@@ -1,1 +1,0 @@
-window.NOTSTOLEN_PROJECT_DATA = null;
